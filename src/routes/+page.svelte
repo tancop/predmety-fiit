@@ -1,63 +1,96 @@
 <script lang="ts">
     import data from "$lib/assets/predmety.json";
 
-    // len bakalarske predmety pre zimny
-    const subjects = data.filter(
-        (it) => it.kod.endsWith("_B") && it.semester === "ZS",
-    );
+    // len bakalarske predmety
+    const allSubjects = data.filter((it) => it.kod.endsWith("_B"));
 
-    let checked = $state<Record<number, boolean>>({});
-    let selected = $state(0);
+    let checked = $state<Record<string, boolean>>({});
+    let hovered = $state(0);
+
+    let selected = $state<Record<string, boolean>>({});
+
+    let semester = $state('ZS');
+
+    const subjects = $derived(allSubjects.filter(it => it.semester === semester));
 
     $effect(() => {
         localStorage.setItem('checked', JSON.stringify(checked));
-    })
+    });
 
-    function getClassName(idx: number): string {
+    $effect(() => {
+        localStorage.setItem('selected', JSON.stringify(selected));
+    });
+
+    function getClassName(idx: number, kod: string): string {
         let className = "";
 
-        if (checked[idx]) {
+        if (checked[kod]) {
             className += "disabled ";
+        } else if (selected[kod]) {
+            className += "selected ";
         }
 
-        if (idx == selected) {
-            className += "selected ";
+        if (idx == hovered) {
+            className += "hovered";
         }
 
         return className;
     }
 
-    function handleFocus(idx: number) {
-        if (!checked[idx]) {
-            selected = idx;
+    function handleFocus(idx: number, kod: string) {
+        if (!checked[kod]) {
+            hovered = idx;
         }
     }
 
     function loadFromStorage() {
-        const entry = localStorage.getItem('checked');
+        let entry = localStorage.getItem('checked');
 
         if (entry) {
             checked = JSON.parse(entry);
+        }
+
+        entry = localStorage.getItem('selected');
+
+        if (entry) {
+            selected = JSON.parse(entry);
         }
     }
 </script>
 
 <main {@attach loadFromStorage}>
-    <h1>Predmety ZS</h1>
+    <h1>Predmety
+        <select class="semester" bind:value={semester}>
+            <option selected>ZS</option>
+            <option>LS</option>
+        </select>
+    </h1>
 
     <div class="hbox">
         <table>
+            <thead>
+                <tr>
+                    <th>Ukončené</th>
+                    <th>Výber</th>
+                </tr>
+            </thead>
             <tbody>
                 {#each subjects as subject, idx (subject.kod)}
                     <tr
-                        class={getClassName(idx)}
-                        onmouseover={() => handleFocus(idx)}
-                        onfocus={() => handleFocus(idx)}
+                        class={getClassName(idx, subject.kod)}
+                        onmouseover={() => handleFocus(idx, subject.kod)}
+                        onfocus={() => handleFocus(idx, subject.kod)}
                     >
-                        <td class="checkbox">
+                        <td class="checkbox" align="center">
                             <input
                                 type="checkbox"
-                                bind:checked={checked[idx]}
+                                bind:checked={checked[subject.kod]}
+                            />
+                        </td>
+                        <td class="checkbox" align="center">
+                            <input
+                                type="checkbox"
+                                bind:checked={selected[subject.kod]}
                             />
                         </td>
                         <td>{subject.kod}</td>
@@ -68,7 +101,7 @@
         </table>
 
         <div class="display">
-            {const sub = $derived(subjects[selected])}
+            {const sub = $derived(subjects[hovered])}
             <h2>{sub.kod}</h2>
             <p>{sub.nazov}</p>
             <p>{sub.garantuje}</p>
@@ -102,6 +135,11 @@
         width: 100%;
     }
 
+    .semester {
+        font-size: inherit;
+        font-weight: inherit;
+    }
+
     .hbox {
         display: flex;
 
@@ -117,9 +155,6 @@
     }
 
     .checkbox {
-        justify-content: center;
-        align-items: center;
-
         & > input {
             --check-size: 1.5rem;
             width: var(--check-size);
@@ -132,8 +167,12 @@
         text-decoration: line-through;
     }
 
-    .selected {
+    .hovered {
         background-color: hsl(0, 0%, 90%);
+    }
+
+    .selected {
+        color: hsl(120, 80%, 40%);
     }
 
     .display {
