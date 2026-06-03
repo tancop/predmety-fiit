@@ -1,0 +1,1498 @@
+[
+  {
+    "kod": "ALG_I",
+    "nazov": "Algebra",
+    "garantuje": "doc. RNDr. Jana Šiagiová, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Počas semestra 2 úspešne absolvované testy. Záverečná písomná skúška, podmienka na absolvovanie predmetu celkovo min. 56%. Výsledná známka sa stanoví v súlade s pravidlami určenými študijným poriadkom STU.",
+      "zaverecne": "Celková známka z predmetu sa skladá z dvoch priebežných testov počas semestra, spolu max. 40 bodov a hodnotenia písomnej skúšky, max. 60 bodov. Z priebežných testov je potrebné získať spolu aspoň 20 bodov. Výsledná známka sa určí podľa pravidiel daných študijným poriadkom STU, pričom z celkového hodnotenia je nutné dosiahnuť aspoň 56% bodov."
+    },
+    "ciel_predmetu": "Poslucháč je oboznámený s dôležitými algebraickými konštrukciami, ktoré sa používajú v matematike. Prehĺbi si základné poznatky z algebry získané na bakalárskom štúdiu a otvára možnosti pre samostatné štúdium tých častí informatiky, kde sa používajú algebraické štruktúry a kategórie: teória formálnych jazykov (pologrupy), umelá inteligencia (zväzy), teória procesov (procesové algebry), teória typov (kategórie), atď."
+  },
+  {
+    "kod": "ADM_B",
+    "nazov": "Algebra a diskrétna matematika",
+    "garantuje": "doc. Mgr. Monika Kováčová, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Počas semestra je potrebné úspešne absolvovať 2 testy a odovzdať všetky vypracované domáce úlohy v požadovanej kvalite. Študent je hodnotený aj priebežne na cvičeniach v rozsahu maximálne 20% z celkového bodového hodnotenia. Predmet končí záverečnou písomnou skúškou. Podmienka na absolvovanie predmetu celkovo je min. 56%, pričom zo semestrálnej časti aj zo skúškovej časti je potrebné dosiahnuť aspoň 50% bodového hodnotenia.",
+      "zaverecne": "Celková známka z predmetu je tvorená semestrálnym hodnotením a hodnotením na skúške. Semestrálne hodnotenie tvoria dva priebežné testy, spolu za maximálne 40 bodov a priebežné hodnotenie práce na cvičeniach, spolu maximálne za 20 bodov. Zo semestrálneho hodnotenia je potrebné získať minimálne 50% bodov. Hodnotenie na skúške je založené na výsledku písomného skúškového testu, za maximálne 40 bodov tak, aby celkový súčet bodov bol 100 bodov. Na skúške je potrebné získať minimálne 50% bodov zo všetkých možných. Výsledná známka sa určí podľa pravidiel daných študijným poriadkom STU. Z celkového hodnotenia je nutné dosiahnuť aspoň 56% bodov."
+    },
+    "ciel_predmetu": "Oboznámiť študentov v bakalárskom štúdiu so základnými algebraickými matematickými štruktúrami, ktoré sú požadované pri štúdiu informatiky. Rozvinúť u študentov schopnosť rigorózneho matematického myslenia pri riešení a formulovaní informatických problémov. Predpoklady na úspešné absolvovanie skúšky z tohto predmetu sú základné stredoškolské vedomosti z teórie množín a z algebry."
+  },
+  {
+    "kod": "AZA_B",
+    "nazov": "Analýza a zložitosť algoritmov",
+    "garantuje": "doc. RNDr. Silvester Czanner, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Každú neúčasť je potrebné ospravedlniť cez študijné oddelenie v AIS. Počas semestra sú dve priebežné zadania. Prvé vo forme testu za 20 bodov, druhé vo forme praktickej implementácie a analýzy algoritmu za 30 bodov. Podmienkou účasti na skúške je zisk aspoň 20 bodov spolu za priebežné zadania. V skúškovom období je písomná skúška je za 50 bodov, pre jej úspešné absolvovanie je potrebné získať aspoň 20 bodov. Na úspešné absolvovanie predmetu je potrebné získať spolu za priebežné testy a skúšku aspoň 56 bodov. V prípade porušenia dohodnutých pravidiel počas písania testov má vyučujúci v zmysle Študijného poriadku STU právo študentovi nepridelitť kredity za absolvovanie predmetu udelením hodnotenia FX. Záverečné hodnotenie je urobené podľa celkového počtu získaných bodov v zmysle Študijného poriadku STU.",
+      "zaverecne": "Počas obdobia výučby: 50% Skúška: 50 %"
+    },
+    "ciel_predmetu": "Študent sa naučí základné techniky návrhu a analýzy zložitosti algoritmov. Na vybraných algoritmoch z rôznych oblastí sa demonštrujú tieto techniky. Študent týmto algoritmom rozumie a vie analyzovať ich implementáciu pre vhodne zvolené dátové štruktúry. Na základe nadobudnutých vedomostí je schopný určiť výpočtovú zložitosť algoritmov ako aj jednoduchých programov."
+  },
+  {
+    "kod": "AJ1_B",
+    "nazov": "Anglický jazyk I",
+    "garantuje": "Mgr. Barbara Drnajová",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Študenti urobia individuálnu prezentáciu za 30 bodov/minimálny počet bodov je 15, urobia 2 skupinové prezentácie, každá za 10 bodov(spolu 20 bodov, pričom minimálny počet bodov je 5 z každej) a 2 interaktívne skupinové prezentácie, každá za 5 bodov(spolu 10 bodov, pričom minimálny počet bodov je 2,5 z každej). Priebežný test za 20 bodov (minimálny počet bodov je 12). Skúška je za 20 bodov, pričom minimálny počet bodov je 12.",
+      "zaverecne": "individuálna prezentácia – 30%, skupinová prezentácia – 30%, priebežný test – 20%, skúška – 20%"
+    },
+    "ciel_predmetu": "Študenti získajú zručnosti ústnej a písomnej komunikácie v oblasti akademických a profesijných potrieb absolventov. Po absolvovaní predmetu by študenti mali byť schopní: -hovoriť na témy bežného a profesijného života vo forme monológu i dialógu, rýchlo a správne ústne reagovať na počutý podnet, -zvládnuť prezentačné zručnosti, -čítať s porozumením odbornú literatúru -správne písať s rozlíšením formálnych a neformálnych jazykových konštrukcií."
+  },
+  {
+    "kod": "AJ2_B",
+    "nazov": "Anglický jazyk II",
+    "garantuje": "Mgr. Barbara Drnajová",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Študenti urobia individuálnu prezentáciu za 30 bodov/minimálny počet bodov je 15, urobia 2 skupinové prezentácie, každá za 10 bodov(spolu 20, pričom minimálny počet bodov je 5 bodov z každej) a 2 interaktívne skupinové prezentácie, každá za 5 bodov(spolu 10 bodov, pričom minimálny počet bodov je 2,5 z každej) 1 priebežný test – 20 bodov, pričom minimálny počet bodov je 11. Skúška je za 20 bodov, pričom minimálny počet bodov je 11.",
+      "zaverecne": "Individuálna prezentácia – 30%, skupinové prezentácie – 30%, priebežný test – 20%, skúška – 20%"
+    },
+    "ciel_predmetu": "Študenti získajú zručnosti ústnej a písomnej komunikácie v oblasti akademických a profesijných potrieb absolventov, v rámci daného stupňa komunikatívnej kompetencie študentov. Po absolvovaní predmetu by študenti mali byť schopní: -hovoriť na témy bežného a profesijného života vo forme monológu i dialógu, rýchlo a správne ústne reagovať na počutý podnet, -zvládnuť prezentačné zručnosti, -čítať s porozumením odbornú literatúru -správne písať s rozlíšením formálnych a neformálnych jazykových konštrukcií."
+  },
+  {
+    "kod": "ISA_I",
+    "nazov": "Aplikácie inteligentných systémov",
+    "garantuje": "doc. Ing. Giang Nguyen Thu, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Študent napĺňa podmienky absolvovania predmetu preukazovaním vlastných vedomostí a zručností. Študent je hodnotený na základe práce na cvičeniach a výsledkov záverečnej skúšky: – práca na úlohách v rámci cvičení: 60% – skúška (písomná): 40% Ďalšie podmienky pre úspešné absolvovanie predmetu: – vypracovanie úloh v akceptovateľnej kvalite, jeho odovzdanie a prezentovanie podľa harmonogramu; – získanie aspoň 30% z celkového hodnotenia počas semestra; – získanie aspoň 20% z celkového hodnotenia zo skúšky; – získanie aspoň 56% (bodov) v súčte z celkového hodnotenia za semester a skúšku. Študent je povinný sa zúčastňovať všetkých vzdelávacích činností. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom a podľa platnej klasifikačnej stupnice na FIIT STU.",
+      "zaverecne": "Študent napĺňa podmienky absolvovania predmetu preukazovaním vlastných vedomostí a zručností. Študent je hodnotený na základe práce na cvičeniach a výsledkov záverečnej skúšky: – práca na úlohách v rámci cvičení: 60% – skúška (písomná): 40% Ďalšie podmienky pre úspešné absolvovanie predmetu: – vypracovanie úloh v akceptovateľnej kvalite, jeho odovzdanie a prezentovanie podľa harmonogramu; – získanie aspoň 30% z celkového hodnotenia počas semestra; – získanie aspoň 20% z celkového hodnotenia zo skúšky; – získanie aspoň 56% (bodov) v súčte z celkového hodnotenia za semester a skúšku. Študent je povinný sa zúčastňovať všetkých vzdelávacích činností. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom a podľa platnej klasifikačnej stupnice na FIIT STU."
+    },
+    "ciel_predmetu": "Absolvovaním predmetu študent získa vedomosti o vývoji a nasadení aplikácií inteligentných systémov reálneho sveta. Prostredníctvom prednášok, cvičení a projektov sa študenti budú zaoberať teóriou, praktickými vedomosťami a zručnosťami, ktoré sú základom strojového učenia z hľadiska vybudovania aplikácií inteligentných systémov s ohľadom na ochranu údajov. Výsledky vzdelavania poskytnú študentom príležitosť na zlepšenie porozumenia špecifiká strojového učenia v aplikačných doménach ako elektronické obchodovanie, elektronické monitorovanie, alebo diaľkové snímanie. Práca na individuálnych projektoch povzbudia študentom k vlastným nápadom realizácie aplikácií inteligentných systémov pomocou strojového učenia v obidvoch fázach vývoja a nasadenia."
+  },
+  {
+    "kod": "AASS_I",
+    "nazov": "Aplikačné architektúry softvérových systémov",
+    "garantuje": "Ing. Eugen Molnár, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Model časti architektúry softvérového systému: aspoň 50% bodov z max. počtu 30 bodov Záverečný test: maximálne 70 bodov Celkový počet bodov za obe časti uvedené vyššie podľa Študijného poriadku FIIT STU",
+      "zaverecne": "Záverečný test (max. 70 bodov)."
+    },
+    "ciel_predmetu": "Naučiť študentov modelovať architektúru viacvrstvového internetového systému. Vysvetliť základné služby aplikačných serverov. Vysvetliť základné princípy tvorby modernej prezentačnej vrstvy. Vysvetliť základné princípy architektúr orientovaných na služby (SOA). Naučiť študentov prístup k tvorbe viacvrstvového internetového systému."
+  },
+  {
+    "kod": "APC_B",
+    "nazov": "Aplikačné programovanie v C++",
+    "garantuje": "Mgr. Peter Koscelanský",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Konečné hodnotenie predmetu pozostáva z práce počas semestra a skúšky. Počas semestra sa dajú odovzdávať vypracované domáce úlohy a získavať za ne body. Skúška je písomného charakteru formou testu. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Vypracovanie zadaní – 60% z celkového hodnotenia predmetu. Skúška – 40% z celkového hodnotenia predmetu."
+    },
+    "ciel_predmetu": "Študent získa hlbšie znalosti a zručnosti programovacieho jazyka C++. Hlavne z najnovšieho štandardu C++17, ako aj z nového ešte nie plne adoptovaného C++20 a ďalších technických špecifikácií. Zameranie bude na princípy fungovania nových konštrukcií a ako ich v praxi použiť na zjednodušenie a sprehľadnenie kódu. Absolvent spozná cenu abstrakcií a ich dopad na pamäťovú a časovú náročnosť vykonávania programu. Praktické príklady budú multiplatformové."
+  },
+  {
+    "kod": "AIS_I",
+    "nazov": "Architektúra informačných systémov",
+    "garantuje": "doc. Ing. Rastislav Bencel, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Za prácu počas semestra je maximálne 60 bodov 2 x Test = maximálne 2 x 10 = 20 bodov 40 bodov maximálne za vypracovaný, odovzdaný projekt a prácu na cvičeniach Na zápočet (splnenie kritérií skúšky) je potrebných minimálne 36 bodov.",
+      "zaverecne": "Počas semestra 2x test v anglickom jazyku (2 x 10 bodov maximum) Vypracovanie, odovzdanie a prezentácia projektu maximálne 40 bodov Skúška – maximálne 60 bodov Spolu za predmet maximálne 100 bodov"
+    },
+    "ciel_predmetu": "Účelom premetu je poskytnúť študentom základné východiská, fundamentálne idey a metodické postupy, ktoré sa v praxi uplatňujú v praxi pri návrhu architektúr informačných systémov."
+  },
+  {
+    "kod": "APS_I",
+    "nazov": "Architektúra počítačových systémov",
+    "garantuje": "doc. Ing. Lukáš Kohútka, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Podmienky absolvovania predmetu: 1. Samostatná práca na semestrálnom projekte. Odovzdanie projektu je nutnou podmienkou získania zápočtu. Hodnotenie projektu sa podieľa na celkovom výsledku 50% (max. 50 bodov za projekt, minimálne treba získať 25 bodov). 2. Absolvovanie skúškovej písomky. Skúšková písomka sa podieľa na celkovom výsledku 50% (max. 50 bodov za písomku, dokopy treba získať za skúšku a projekt 56 bodov).",
+      "zaverecne": "Priebežné hodnotenie: Semestrálny projekt a jeho záverečná obhajoba Záverečné hodnotenie: Záverečná skúška"
+    },
+    "ciel_predmetu": "Získať vedomosti o architektúrach moderných počítačových systémov na čipe vrátane ich návrhu, implementácie a verifikácie. Pochopiť princípy počítačových systémov na čipe, návrhu a optimalizácie CPU, systémov na čipe (SoC), prúdového spracovania, podpory virtualizácie, architektúry multiprocesorového systému, typy pamäti, mechanizmy koherencie pamäti a cache."
+  },
+  {
+    "kod": "AS_I",
+    "nazov": "Architektúra softvéru",
+    "garantuje": "doc. Ing. Fedor Lehocki, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent musí predniesť schválenú seminárnu tému a vypracovať všetky časti projektu podľa zadania a odovzdať ich v priebehu obdobia výučby. V opačnom prípade, študent bude hodnotený známkou FX. Nenulový počet bodov študent môže získať len za prednesenie seminárnej témy a časti projektu odovzdané požadovaným spôsobom najneskôr v stanovených termínoch. Študent, ktorý sa dopustí plagiátorstva v projekte v hocijakom rozsahu, bude hodnotený známkou FX.",
+      "zaverecne": "Hodnotenie v priebehu obdobia výučby predstavuje 70% celkového hodnotenia a pozostáva z týchto zložiek: – projekt – 48% – seminárna prezentácia – 22% Záverečné hodnotenie je realizované písomnou skúškou, ktorá predstavuje 30% celkového hodnotenia."
+    },
+    "ciel_predmetu": "Cieľom predmetu je poskytnúť študentom príležitosť získať rôzne perspektívy na uvažovanie o architektúre softvéru ako fundamentálnom pojme vo vývoji softvéru. Predmet sa snaží poukázať na to, že architektúra softvéru je viac než schematické architektonické štýly známe z ranného obdobia. Ukazuje, ako sa s architektúrou softvéru dá vysporiadať prostredníctvom jazykov vzorov, ako je spojená s ľuďmi, ako ju udržať úspornou a viac. Študenti sa toto všetko učia prostredníctvom ich vlastnej praktickej práce a intenzívnej diskusie."
+  },
+  {
+    "kod": "AOSD_I",
+    "nazov": "Aspektovo-orientovaný vývoj softvéru",
+    "garantuje": "doc. Ing. Ján Lang, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent musí predniesť schválenú seminárnu tému a vypracovať všetky časti projektu podľa zadania a odovzdať ich v priebehu obdobia výučby. V opačnom prípade, študent bude hodnotený známkou FX. Nenulový počet bodov študent môže získať len za prednesenie seminárnej témy a časti projektu odovzdané požadovaným spôsobom najneskôr v stanovených termínoch. Študent, ktorý sa dopustí plagiátorstva v projekte v hocijakom rozsahu, bude hodnotený známkou FX.",
+      "zaverecne": "Hodnotenie v priebehu obdobia výučby predstavuje 70% celkového hodnotenia a pozostáva z týchto zložiek: – projekt – 50% – seminárna prezentácia – 20% Záverečné hodnotenie je realizované písomnou skúškou, ktorá predstavuje 30% celkového hodnotenia."
+    },
+    "ciel_predmetu": "Cieľom predmetu je zvládnutie základov aspektovo-orientovaného vývoja softvéru, ktoré umožňuje vyšší stupeň oddelenia záležitostí prostredníctvom modularizácie pretínajúcich záležitostí. Predmet poskytuje prehľad aspektovo-orientovaných prístupov k vývoju softvéru cez všetky jeho etapy, ako aj s nimi spojených programovacích jazykov. Predmet pokrýva aj súvis aspektovo-orientovaného vývoja softvéru a radov softvérových výrobkov. Študenti nadobudnú praktické skúsenosti s v súčasnosti najvýznamnejším aspektovo-orientovaným jazykom, AspectJ."
+  },
+  {
+    "kod": "BKS_I",
+    "nazov": "Bezdrôtové komunikačné systémy",
+    "garantuje": "doc. Dr. Ing. Michal Ries",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Počas semestra študenti vypracujú 5 zadaní s možnosťou získať 45 bodov (4x10b a 1x5b). Jednotlivé zadania zahŕňajú WiFi technológie, GPS a GSM. Z každého zadania je nutným predpokladom pre absolvovanie predmetu získať nenulový počet bodov. Jednotlivé zadania, ako aj detailný spôsob hodnotenia zadaní bude konzultovaný na cvičeniach. Pre motivovaných študentov je možné vypracovať individuálne zadania počas celého semestra, ktoré budú hodnotené osobitne.",
+      "zaverecne": "Skúška je za 55b (45 test a 10b ústna časť). Skúška sa koná v stanovený deň a vyžaduje sa z písomnej časti zisk aspoň 50% bodov a z ústnej časti nenulový počet. Celkové hodnotenie za predmet je podľa štandardnej tabuľky."
+    },
+    "ciel_predmetu": "Cieľom predmetu je oboznámiť poslucháčov s problematikou moderných bezdrôtových komunikačných a navigačných systémov z pohľadu ich systémovej architektúry, protokolového modelu, použitých prístupových metód a oblasti využitia. Po absolvovaní by mal byť schopný navrhnúť a analyzovať prostredie a fungovanie WiFi sietí (séria 802.11 štandardov), Bluetooth (802.15) a mobilných sietí (GSM, UMTS) s dôrazom na fizickú a prístupovú vrstvu."
+  },
+  {
+    "kod": "BIT_I",
+    "nazov": "Bezpečnosť informačných technológií",
+    "garantuje": "prof. Ing. Volodymyr Khylenko, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Predmet je realizovaný formou prednášok, cvičení a projektovej/semestrálnej práce. Študenti realizujú projekt, ktorý musí byť prezentovaný a zadané úlohy. Študent môže za vyriešené úlohy (6*4) a project (40) získať spolu 60 bodov, pričom minimálny počet bodov je 30. Skúška je vykonaná písomnou formou za 40 bodov, pričom minimálny počet bodov je 10. Ak študent získa najmenej 92 bodov je hodnotený klasifikačným stupňom A, ak získa najmenej 83 bodov je hodnotený klasifikačným stupňom B, ak získa najmenej 74 bodov je hodnotený klasifikačným stupňom C, ak získa najmenej 65 bodov je hodnotený klasifikačným stupňom D, ak získa najmenej 56 bodov je hodnotený klasifikačným stupňom E, ak získa menej ako 56 bodov je hodnotený klasifikačným stupňom FX.",
+      "zaverecne": "Študenti realizujú projekt, ktorý musí byť prezentovaný a zadané úlohy. Študent môže za vyriešené úlohy a projekt získať 60 bodov. Skúška je vykonaná písomnou formou za 40 bodov."
+    },
+    "ciel_predmetu": "Absolvovaním predmetu bude študent ovládať koncepcie, metódy a prostriedky na zabezpečenie dôvernosti, integrity a dostupnosti aktív systémov na báze informačných technológií. Študent získa znalosti potrebné pri návrhu a implementácii bezpečných počítačových a informačných systémov."
+  },
+  {
+    "kod": "BOS_I",
+    "nazov": "Bezpečnosť operačných systémov",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "- aktívna účasť na cvičeniach, – vypracovať a odovzdať úlohy na cvičeniach, – odovzdať zadania a referát, – získať aspoň 10 bodov z hodnotenia cvičení.",
+      "zaverecne": "- splniť podmienky pripustenia ku skúške, – získať aspoň 36 bodov z 65 možných na skúške, – získať celkovo aspoň 56 bodov."
+    },
+    "ciel_predmetu": "Absolvovaním predmetu bude študent ovládať pokročilé metódy a prostriedky zaistenia dôvernosti, integrity a dostupnosti prostriedkov počítačového systému na úrovni a prostredníctvom nástrojov operačného systému."
+  },
+  {
+    "kod": "BVI_I",
+    "nazov": "Bezpečnosť v internete",
+    "garantuje": "doc. Ing. Ladislav Hudec, CSc.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "V rámci seminárov študenti spracovávajú teoretické aspekty individuálnych bezpečnostných projektov. Študent v rámci seminára predloží špecifikáciu projektu (maximálne 4 body), prednesie dve správy (15 minútová prezentácia v Powerpointe) o dosiahnutom progrese (maximálne 3 body za každú správu). V rámci projektu študent vykoná experimenty s bezpečnostným nástrojom a výsledky dokumentuje v záverečnej správe projektu (maximálne 10 bodov). Na úspešné absolvovanie seminára a projektovej práce a pripustenie ku skúške musí študent dosiahnuť súhrnne aspoň 11 bodov. Skúška je písomnou formou (test). Výsledky testu predstavujú 60% výsledného hodnotenia. Hodnotenie študenta je súčet hodnotenia za seminár, za projekt a za skúšku. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Práca na seminároch 20%; Semestrálny projekt 20% Skúška 60%"
+    },
+    "ciel_predmetu": "Získať znalosti metód a prostriedkov zaistenia bezpečnosti v Internete. Vedieť opísať architektúru, štruktúru a postupy implementácie bezpečnostných mechanizmov a funkcií na úrovni sieťovej technológie a základných informačných technológií v Internete."
+  },
+  {
+    "kod": "CLOUD_I",
+    "nazov": "Cloudové počítanie",
+    "garantuje": "doc. Ing. Ladislav Hluchý, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent musí vypracovať všetky časti projektu podľa zadania a odovzdať ich v priebehu obdobia výučby. V opačnom prípade, študent bude hodnotený známkou FX. Nenulový počet bodov študent môže získať len za časti projektu odovzdané najneskôr v stanovených termínoch požadovaným spôsobom. Študent, ktorý sa dopustí plagiátorstva v hocijakom rozsahu, bude hodnotený známkou FX. Hodnotenie v priebehu obdobia výučby predstavuje 70% celkového hodnotenia a je plne založené na projektovej činnosti. Záverečné hodnotenie je realizované písomnou skúškou, ktorá predstavuje 30% celkového hodnotenia.",
+      "zaverecne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent musí vypracovať všetky časti projektu podľa zadania a odovzdať ich v priebehu obdobia výučby. V opačnom prípade, študent bude hodnotený známkou FX. Nenulový počet bodov študent môže získať len za časti projektu odovzdané najneskôr v stanovených termínoch požadovaným spôsobom. Študent, ktorý sa dopustí plagiátorstva v hocijakom rozsahu, bude hodnotený známkou FX. Hodnotenie v priebehu obdobia výučby predstavuje 70% celkového hodnotenia a je plne založené na projektovej činnosti. Záverečné hodnotenie je realizované písomnou skúškou, ktorá predstavuje 30% celkového hodnotenia."
+    },
+    "ciel_predmetu": "Študenti sa zoznámia so základnými pojmami z oblasti cloudového počítania a s príbuznými témami akými sú kontajnerizácia, serverless computing, edge computing a iné. Dozvedia sa aké sú základné modely cloudových služieb a oboznámia sa s ich orchestráciou. Absolvovaním predmetu budú študenti ovládať koncepty cloudového počítania a budú schopní navrhnúť a vytvoriť cloudové informačné systémy."
+  },
+  {
+    "kod": "DBS_B",
+    "nazov": "Databázové systémy",
+    "garantuje": "doc. Ing. Rastislav Bencel, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Podmienky získania kreditov: – príprava a odovzdanie všetkých povinných zadaní a projektov – získanie min. 20 bodov z projektu (40bodov) a z každého zadania získať minimálne 50% bodov – získanie min. 50 % z každej časti záverečného testu. Zaverečný test reprezentuje 60% bodov výslednej známky A : 92 – 100 % B : 83 – 91 % C : 74 – 82 % D : 65 – 73 % E : 56 – 64 % FX : 0 – 55 %",
+      "zaverecne": "projekt – 40% záverečný písomný test – 60%"
+    },
+    "ciel_predmetu": "Získať teoretické a praktické znalosti o dátovom modelovaní a databázových technológiách potrebné pre návrh a tvorbu aplikácií pracujúcich s databázou a správu databázových systémov."
+  },
+  {
+    "kod": "DSA_B",
+    "nazov": "Datové štruktúry a algoritmy",
+    "garantuje": "doc. Ing. Lukáš Kohútka, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Môžete získať 100 bodov: Zadania: 50 Skúška: 50 Pre účasť na skúške je potrebné získať celkovo min. 28 bodov za zadania. Všetko, čo sa predkladá na hodnotenie, musí byť vlastná samostatná práca študenta alebo musí byť označené ako prevzaté. Samozrejme, body možno získať len za vlastnú prácu. Opisovanie sa netoleruje. Pokiaľ sa študent pokúša absolvovať tento predmet nie vlastnou prácou, kvalifikuje sa na FX.",
+      "zaverecne": "Vypracovanie zadaní – 50% z celkového hodnotenia predmetu Skúška – 50% z celkového hodnotenia predmetu"
+    },
+    "ciel_predmetu": "Získať hlbšie znalosti o metódach navrhovania efektívnych algoritmov a dátových štruktúr a osvojíť si príslušné zručnosti. Pochopiť princípy špecifikovania údajových typov. Zvládnuť postupy, metódy, štruktúry údajov pre usporadúvanie a vyhľadávanie. Získať praktické skúsenosti v oblasti implementovania algoritmov a údajových typov."
+  },
+  {
+    "kod": "DMBLOCK_B",
+    "nazov": "Digitálne meny a Blockchain",
+    "garantuje": "doc. Ing. Kristián Košťál, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Predmet je realizovaný formou prednášok, cvičení a projektovej/semestrálnej práce. Študenti realizujú 2 viac týždňové projekty, ktoré musia byť odprezentované – 40% z celkového hodnotenia predmetu. 5 zadaných menších úloh na cvičeniach – 20% z celkového hodnotenia predmetu. Študent môže za vyriešené úlohy a projekty získať dokopy 60 bodov. Podmienkou účasti na skúške je získanie minimálne 50 % maximálneho priebežného bodového hodnotenia. Písomná skúška tvorí 40% celkového hodnotenia predmetu. Na úspešné ukončenie predmetu je potrebné získať minimálne 50% z maximálneho bodového hodnotenia skúšky. Ak študent získa najmenej 92 bodov je hodnotený klasifikačným stupňom A, ak získa najmenej 83 bodov je hodnotený klasifikačným stupňom B, ak získa najmenej 74 bodov je hodnotený klasifikačným stupňom C, ak získa najmenej 65 bodov je hodnotený klasifikačným stupňom D, ak získa najmenej 56 bodov je hodnotený klasifikačným stupňom E, ak získa menej ako 56 bodov je hodnotený klasifikačným stupňom FX.",
+      "zaverecne": "Vypracovanie projektov – 40% z celkového hodnotenia predmetu. Vypracovanie zadaní na cvičeniach – 20% z celkového hodnotenia predmetu. Podmienkou účasti na skúške je získanie minimálne 50 % maximálneho priebežného bodového hodnotenia. Skúška – 40% z celkového hodnotenia predmetu. Na úspešné ukončenie predmetu je potrebné získať minimálne 50% z maximálneho bodového hodnotenia skúšky."
+    },
+    "ciel_predmetu": "Absolvovaním predmetu bude študent ovládať koncepcie, definície a technológie súvisiace s digitálnymi menami a blockchainom. Študent získa znalosti potrebné pri návrhu a implementácii digitálnych mien a blockchain technológií."
+  },
+  {
+    "kod": "DSOZB_I",
+    "nazov": "Digitálne spracovanie zvuku, obrazu a biosignálov",
+    "garantuje": "prof. Ing. Vanda Benešová, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "V priebehu semestra bude: jeden priebežný test za max. 10 bodov, protokoly z jednotlivých cvičení ohodnotené max. 40-timi bodmi. V skúškovom období bude záverečná skúška za max. 50 bodov. Na získanie hodnotenia A je potrebné získať najmenej 92 bodov, na získanie hodnotenia B najmenej 83 bodov, na hodnotenie C najmenej 74 bodov, na hodnotenie D najmenej 65 bodov a na hodnotenie E najmenej 56 bodov. Kredity sa neudelia študentovi, ktorý získal behom semestra menej ako 25 bodov. Jedná sa o body z priebežného testu plus body z protokolov z jednotlivých cvičení.",
+      "zaverecne": "Priebežný test 10 % Protokoly z cvičení 40% Záverečné hodnotenie: záverečný test 50%"
+    },
+    "ciel_predmetu": "V rámci tohto kurzu si študenti osvoja základné vedomosti z teórie digitálneho spracovania signálu v časovej doméne (zvuk) alebo priestorovej doméne (obraz). Študenti ovládajú teoretické základy a vedia prakticky uplatniť spracovanie signálu vo frekvenčnej doméne prostredníctvom lineárnych transformácií, predovšetkým Diskrétnej Fourierovej Transformácie DFT pre jednodimenzionálne a DFT2 pre dvojdimenzionálne signály. Ďalej študenti poznajú teóriu a vedia prakticky používať ďalšie transformácie ako Diskrétna Cosínová Transformácia DCT a DCT2, Wavelet transformácia a ďalšie. Tieto vedomosti vedia študenti uplatniť pre aplikácie spracovania zvuku, obrazu a biosignálov. Ďalej študenti poznajú princípy redukcie dát zvuku, obrazu a video signálov v spektrálnej oblasti, dokážu používať spektrálnu analýzu pri kompresii dát a ovládajú aj príslušné normy MP3,JPEG, JPEG2000 a normy MPEG kompresie."
+  },
+  {
+    "kod": "DM_B",
+    "nazov": "Digitálny marketing",
+    "garantuje": "Mgr. Karol Klobušický, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Podmienkou absolvovania predmetu je aktívna účasť na prednáškach a cvičeniach, kde každá účasť bude hodnotená 10 bodmi až do výšky max 100 bodov. Na získanie zápočtu je potrebné celkovo získať minimálne 60 bodov, ktoré je možné získať kombináciou bodov za účasť na prednáške a vypracovanými zadaniami na cvičeniach záverečného testu. Konečné hodnotenie študenta známkou sa riadi aktuálnym študijným poriadkom.",
+      "zaverecne": "- aktívna účasť na prednáškach a seminároch – 100 %"
+    },
+    "ciel_predmetu": "Absolventi získajú teoretické aj praktické poznatky a prehľad v digitálnom marketingu od vytvorenia funkčnej stratégie až po využívanie rôznych nástrojov a rôznych sociálnych sietí ako Instagram, YouTube, Facebook a Google. Získajú tiež informácie o marketingu založenom na obsahu, využití gamifikácie v marketingu a aktuálnych trendoch v digitálnom marketingu."
+  },
+  {
+    "kod": "DP1_IB_I",
+    "nazov": "Diplomový projekt I",
+    "garantuje": "Ing. Katarína Jelemenská, PhD.",
+    "semester": "ZS, LS",
+    "hodnotenie": {
+      "priebezne": "- pripravenosť na konzultácie s vedúcim projektu, priebežné výsledky",
+      "zaverecne": "- správa o riešení vyhodnotená vedúcim projektu"
+    },
+    "ciel_predmetu": "Osvojiť si metódy a postupy riešenia relatívne rozsiahlych projektov. Preukázať schopnosť samostatne a tvorivo riešiť zložité úlohy aj výskumného charakteru v súlade so súčasnými metódami a postupmi využívanými v príslušnej oblasti, samostatne, tvorivo a kriticky pristupovať k analýze možných riešení a tvorbe modelov a metód vrátanie ich overenia."
+  },
+  {
+    "kod": "DP2_IB_1",
+    "nazov": "Diplomový projekt II",
+    "garantuje": "Ing. Katarína Jelemenská, PhD.",
+    "semester": "ZS, LS",
+    "hodnotenie": {
+      "priebezne": "- pripravenosť na konzultácie s vedúcim projektu, priebežné výsledky",
+      "zaverecne": "- posudok vedúceho projektu a obhajoba projektu"
+    },
+    "ciel_predmetu": "Osvojiť si metódy a postupy riešenia relatívne rozsiahlych projektov. Preukázať schopnosť samostatne a tvorivo riešiť zložité úlohy aj výskumného charakteru v súlade so súčasnými metódami a postupmi využívanými v príslušnej oblasti, samostatne, tvorivo a kriticky pristupovať k analýze možných riešení a tvorbe modelov a metód vrátanie ich overenia."
+  },
+  {
+    "kod": "DP1_AI_D",
+    "nazov": "Dizertačný projekt I",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Pripravenosť na konzultácie so školiteľom, priebežné výsledky",
+      "zaverecne": "Obhajoba projektu"
+    },
+    "ciel_predmetu": "Osvojiť si metódy vedeckej práce. Získať hlboké vedomosti o oblasti, do ktorej patrí téma dizertačnej práce. Intenzívnym výskumom dosiahnuť pôvodné vedecké výsledky, akceptovateľné na medzinárodnej úrovni. Tento predmet predstavuje prvú etapu riešenia dizertačného projektu."
+  },
+  {
+    "kod": "DP1E_AI4_D",
+    "nazov": "Dizertačný projekt Ie",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Pripravenosť na konzultácie so školiteľom, priebežné výsledky",
+      "zaverecne": "Obhajoba projektu"
+    },
+    "ciel_predmetu": "Osvojiť si metódy vedeckej práce. Získať hlboké vedomosti o oblasti, do ktorej patrí téma dizertačnej práce. Intenzívnym výskumom dosiahnuť pôvodné vedecké výsledky, akceptovateľné na medzinárodnej úrovni. Tento predmet predstavuje prvú časť prvej etapy riešenia dizertačného projektu."
+  },
+  {
+    "kod": "DP2_AI_D",
+    "nazov": "Dizertačný projekt II",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Pripravenosť na konzultácie so školiteľom, priebežné výsledky",
+      "zaverecne": "Obhajoba projektu"
+    },
+    "ciel_predmetu": "Osvojiť si metódy vedeckej práce. Získať hlboké vedomosti o oblasti, do ktorej patrí téma dizertačnej práce. Intenzívnym výskumom dosiahnuť pôvodné vedecké výsledky, akceptovateľné na medzinárodnej úrovni. Tento predmet predstavuje druhú etapu riešenia dizertačného projektu."
+  },
+  {
+    "kod": "DP3E_AI4_D",
+    "nazov": "Dizertačný projekt IIIe",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Pripravenosť na konzultácie so školiteľom, priebežné výsledky",
+      "zaverecne": "Obhajoba projektu"
+    },
+    "ciel_predmetu": "Osvojiť si metódy vedeckej práce. Získať hlboké vedomosti o oblasti, do ktorej patrí téma dizertačnej práce. Intenzívnym výskumom dosiahnuť pôvodné vedecké výsledky, akceptovateľné na medzinárodnej úrovni. Tento predmet predstavuje prvú časť druhej etapy riešenia dizertačného projektu."
+  },
+  {
+    "kod": "DP5_AI_D",
+    "nazov": "Dizertačný projekt V",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Pripravenosť na konzultácie so školiteľom, priebežné výsledky",
+      "zaverecne": "Obhajoba projektu"
+    },
+    "ciel_predmetu": "Osvojiť si metódy vedeckej práce. Získať hlboké vedomosti o oblasti, do ktorej patrí téma dizertačnej práce. Intenzívnym výskumom dosiahnuť pôvodné vedecké výsledky, akceptovateľné na medzinárodnej úrovni. Tento predmet predstavuje piatu etapu riešenia dizertačného projektu."
+  },
+  {
+    "kod": "DP6E_AI4_D",
+    "nazov": "Dizertačný projekt VIe",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Pripravenosť na konzultácie so školiteľom, priebežné výsledky",
+      "zaverecne": "Obhajoba projektu"
+    },
+    "ciel_predmetu": "Osvojiť si metódy vedeckej práce. Získať hlboké vedomosti o oblasti, do ktorej patrí téma dizertačnej práce. Intenzívnym výskumom dosiahnuť pôvodné vedecké výsledky, akceptovateľné na medzinárodnej úrovni. Tento predmet predstavuje druhú časť tretej etapy riešenia dizertačného projektu."
+  },
+  {
+    "kod": "DP7E_AI4_D",
+    "nazov": "Dizertačný projekt VIIe",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Pripravenosť na konzultácie so školiteľom, priebežné výsledky",
+      "zaverecne": "Obhajoba projektu"
+    },
+    "ciel_predmetu": "Osvojiť si metódy vedeckej práce. Získať hlboké vedomosti o oblasti, do ktorej patrí téma dizertačnej práce. Intenzívnym výskumom dosiahnuť pôvodné vedecké výsledky, akceptovateľné na medzinárodnej úrovni. Tento predmet predstavuje prvú časť štvrtej etapy riešenia dizertačného projektu."
+  },
+  {
+    "kod": "ELN_B",
+    "nazov": "Elektronika",
+    "garantuje": "prof. Ing. Viera Stopjaková, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "V priebehu semestra budú test a individuálne úlohy podľa zadania za celkovo 30 bodov, pričom na získaniu prístupu na skúšku je nevyhnutné získať aspoň 10 bodov. Absolvovanie záverečnej písomnej skúšky za max. 70 bodov. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Práca na zadaniach a projektoch: 30% Písomná skúška: 70%"
+    },
+    "ciel_predmetu": "Získať základné znalosti o základných obvodových komponentoch, analógovej a číslicovej elektronike, pochopiť princípy činnosti základných elektronických obvodov systémov. Získať znalosti z teórie, modelovania, analýzy a návrhu analógových obvodov, ako aj kombinačných a sekvenčných logických obvodov a modulov."
+  },
+  {
+    "kod": "FMAN_I",
+    "nazov": "Finančný manažment",
+    "garantuje": "prof. Ing. Antonín Korauš, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Vypracovanie prípadovej štúdie finančno-ekonomickej analýzy vybraného podniku (20 bodov). Priebežne písomne riešené príklady a testy (30 bodov). Na úspešné hodnotenie projektu a hodnotenie testov je potrebných minimálne 25 bodov. Záverečný písomný test (50 bodov). Na úspešné absolvovanie predmetu je potrebných minimálne 65 bodov. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "a. práca na seminároch 10% b. semestrálny projekt 20% c. testy počas semestra 20% d. písomná skúška 50%"
+    },
+    "ciel_predmetu": "Študent rozumie analýze finančného prostredia, je schopný realizovať finančnú analýzu podniku. Chápe procesy a ich vzájomné prepojenie vo finančnej oblasti, orientuje sa v oblasti finančného plánovania v podniku. Uplatňuje sa aj ako finančný analytik na pozíciách, ktoré vyžadujú znalosti z oblasti analýzy finančných trhov a finančnej analýzy podnikov. Má znalosti o finančnom hospodárení a možnostiach financovania podniku."
+  },
+  {
+    "kod": "FORAN_I",
+    "nazov": "Forenzná analýza",
+    "garantuje": "Ing. Milan Pikula",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Študent musí v rámci cvičení odovzdať v termíne jednotlivé časti projektu zameraného na forenznú analýzu. Za vyriešenie projektu môže získať 40 bodov. Projekt sa delí na tieto fázy: úvodná špecifikácia (5b), priebežná prezentácia (5b), finálna prezentácia (10b), finálny dokument (20b), bonusová, nepovinná časť (10b). Skúška je vykonaná písomnou formou za 60 bodov. Hodnotenie študenta je súčet získaných bodov za cvičenie a za skúšku. Klasifikačná stupnica zodpovedá študijnému poriadku fakulty.",
+      "zaverecne": "Študent je priebežne hodnotený na cvičeniach za vyriešenie jednotlivých fáz projektu (maximálne 40 bodov). Priebežné hodnotenie študenta predstavuje 40% z celkového hodnotenia študenta. Nad rámec povinných častí môže študent vypracovať voliteľnú časť projektu za 10 bodov. Skúška je vykonaná záverečným testom, na ktorom môže študent získať maximálne 60 bodov. Záverečný test predstavuje 60% z celkového hodnotenia študenta."
+    },
+    "ciel_predmetu": "Absolvovaním predmetu bude študent ovládať princípy a postupy na forenznú analýzu počítačových systémov z najrozšírenejších platforiem. Ďalej študent získa znalosti potrebné na nespochybniteľný zber a analýzu digitálnych dôkazov v prípade vyšetrovania bezpečnostných incidentov."
+  },
+  {
+    "kod": "FPV_B",
+    "nazov": "Funkcionálne programovanie vo vedeckých výpočtoch",
+    "garantuje": "doc. Mgr. Monika Kováčová, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Priama výučba (spolu 60 hodín): prednášky (prezenčná metóda) 24 h cvičenia (prezenčná metóda) 24 h konzultácie (kombinovaná metóda) 12 h Nepriama výučba (spolu 70 hodín): príprava na prednášky a cvičenia (štúdium literatúry, praktická implementácia zadania) – 18 h príprava na priebežný test a vypracovanie projektu – 26 h príprava na skúšku – 26 hodín Spolu 130 hodín.",
+      "zaverecne": "Celková známka z predmetu sa skladá z priebežného testu počas semestra a hodnotenia vypracovaného projektu – implementácie matematického modelu a funkcionálneho programovania, spolu max. 60 bodov a hodnotenia písomnej skúšky, max. 40 bodov. Výsledná známka sa určí podľa pravidiel daných študijným poriadkom STU. Z celkového hodnotenia je nutné dosiahnuť aspoň 56% bodov."
+    },
+    "ciel_predmetu": "Predmet poskytuje študentom znalosti a praktické zručnosti v oblasti modelovania, dátovej vedy a XAI s dôrazom na funkcionálne programovanie a realizáciu vedeckých výpočtov. Cieľom je naučiť študentov efektívne modelovať reálne systémy pomocou matematických metód a aplikovať funkcionálne programovacie techniky pri implementácii a riešení komplexných výpočtových problémov. Predmet buduje predpoklady pre osvojenie si základných implementačných nástrojov, ktoré sa používajú najmä pri vytváraní rôznych aplikácií umelej inteligencie a v dátovej vede."
+  },
+  {
+    "kod": "FYZ_B",
+    "nazov": "Fyzika",
+    "garantuje": "doc. RNDr. Radoslav Böhm, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "- aktívna účasť na cvičeniach (5x malá písomka po 2b = 10b) – dva písomné testy (2 x 20b = 40b) Na pripustenie ku skúške je nutné získanie aspoň 20b z 50b – záverečná písomná skúška – 50 bodov Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "- práca na cvičeniach (malé písomky, prípadné domáce úlohy) – 10% (10 b); – 2 písomné testy počas semestra – 40% (40 b) Na pripustenie ku skúške je potrebné získať aspoň 20 bodov z 50 bodov, ktoré možno dosiahnuť počas semestra – záverečná písomná skúška (fyzikálne minimum, teoretické otázky, riešenie problémov) – 50% (50 b)"
+    },
+    "ciel_predmetu": "Predmet sprostredkuje vedomosti o mechanike, kmitoch, gravitačnom poli, elektrostatickom poli, pohybe elektrického náboja, magnetickom poli vo vákuu a v rôznych prostrediach, elektromagnetickej indukcii, Maxwellových rovniciach a potrebnom matematickom formalizme. Študent sa naučí používať matematické operácie vo fyzike (vektory, skalárny a vektorový súčin), riešiť jednoduche problémy z mechaniky, systémov sil (centrálne, necentrálne), elektrické a magnetické sily. Aplikovať zákony zachovania. Tiež bude vedieť vyriešiť a aplikovať Maxwellove rovnice na jednoduché problémy."
+  },
+  {
+    "kod": "FYZAKPH_B",
+    "nazov": "Fyzikálne základy počítačových hier",
+    "garantuje": "doc. Ing. Peter Bokes, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "* Povinná účasť na cvičeniach. * Súčet bodov získaných počas semestra a bodov za skúšku musí byť aspoň 56 zo 100 možných.",
+      "zaverecne": "Počas semestra môže študent získať až 46 bodov za vypracovanie domácich úloh zadaných na cvičeniach. Zvyšok bodov, najviac 54, získava študent za skúšku. Na známku E je potrebných aspoň 56 bodov a aj ostatné známky sa prideľujú podľa kritérií v študijnom poriadku."
+    },
+    "ciel_predmetu": "Absolvovaním tohoto predmetu študent (1) získa vedomosti z tých častí fyziky, ktoré sa najviac využívajú pri tvorbe počítačových hier, najmä z kinematiky a dynamiky hmotných bodov a telies, (2) dokáže posúdiť, ktoré fyzikálne zákony treba použiť na popis danej hernej situácie, (3) na základe fyzikálnych zákonov dokáže matematicky formulovať podstatné črty danej hernej situácie, teda vytvoriť jej matematický model, (4) naučí sa rovnice modelu riešiť kombináciou analytických a numerických metód, okrem iného aj numericky riešiť niektoré typy diferenciálnych rovníc, (5) naučí sa implementovať matematický model danej hernej situácie v programovacom prostredí jazyka C a vizualizovať pomocou OpenGL."
+  },
+  {
+    "kod": "GRA_I",
+    "nazov": "Grafové algoritmy",
+    "garantuje": "doc. RNDr. Jana Šiagiová, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent musí predniesť samostatne vypracovaný projekt podľa zadania a odovzdať ho v priebehu obdobia výučby. V opačnom prípade bude študent hodnotený známkou FX. Predmet končí záverečnou písomnou skúškou. Študent, ktorý sa dopustí plagiátorstva v projekte v hocijakom rozsahu, bude hodnotený známkou FX.",
+      "zaverecne": "Vypracovanie a prezentácia zadaní – 30% z celkového hodnotenia predmetu. Písomná skúška – 70% z celkového hodnotenia predmetu. Výsledná známka sa určí podľa pravidiel daných študijným poriadkom STU, pričom z celkového hodnotenia je nutné dosiahnuť aspoň 56% bodov."
+    },
+    "ciel_predmetu": "Študent získa znalosti o triedach grafových algoritmov, ktoré sa vyskytujú v počítačových reprezentáciách grafových štruktúr. Pomocou grafových algoritmov dokáže študovať triedy zložitosti algoritmických úloh. Zvládne formulovať a riešiť úlohy z oblasti sieťového riadenia a aplikácií teórie grafov v projektovaní."
+  },
+  {
+    "kod": "IPVIKT_I",
+    "nazov": "Inovačné podnikanie v IKT",
+    "garantuje": "Ing. Branislav Mišota, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Semestrálny projekt – hlavné časti podnikateľského plánu start-upu Aktivita na cvičeniach a získanie minimálne 56 bodov na skúške",
+      "zaverecne": "Semestrálny projekt – hlavné časti podnikateľského plánu start-upu Aktivita na cvičeniach a získanie minimálne 56 bodov na skúške"
+    },
+    "ciel_predmetu": "Získanie a overenie si základných poznatkov a zručností inovačného podnikania spracovaním hlavných častí podnikateľského plánu start-upu metodikou Disciplined Entrepreneurship"
+  },
+  {
+    "kod": "IAU_B",
+    "nazov": "Inteligentná analýza údajov",
+    "garantuje": "doc. Ing. Giang Nguyen Thu, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Študent napĺňa podmienky absolvovania predmetu preukazovaním vlastných vedomostí a zručností. Študent je hodnotený na základe výsledkov cvičenia (projekt a aktivity) a skúšky. Projekt: 1. fáza – Prieskumná analýza: 15% 2. fáza – Predspracovanie údajov: 15% 3. fáza – Strojové učenie: 20% Aktivity v rámci cvičení: 10% Skúška (písomná): 40% Ďalšie podmienky pre úspešné absolvovanie predmetu: 1. aktívna účasť na cvičeniach 2. vypracovanie projektu v akceptovateľnej kvalite, jeho odovzdanie a prezentovanie podľa harmonogramu 3. získanie aspoň 30% z celkového hodnotenia počas semestra 4. získanie aspoň 20% z celkového hodnotenia zo skúšky 5. získanie aspoň 56% (bodov) v súčte z celkového hodnotenia za semester a skúšku podľa platnej klasifikačnej stupnice na FIIT STU Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Študent napĺňa podmienky absolvovania predmetu preukazovaním vlastných vedomostí a zručností. Študent je hodnotený na základe výsledkov cvičenia (projekt a aktivity) a skúšky. Projekt: 1. fáza – Prieskumná analýza: 15% 2. fáza – Predspracovanie údajov: 15% 3. fáza – Strojové učenie: 20% Aktivity v rámci cvičení: 10% Skúška (písomná): 40% Ďalšie podmienky pre úspešné absolvovanie predmetu: 1. aktívna účasť na cvičeniach 2. vypracovanie projektu v akceptovateľnej kvalite, jeho odovzdanie a prezentovanie podľa harmonogramu 3. získanie aspoň 30% z celkového hodnotenia počas semestra 4. získanie aspoň 20% z celkového hodnotenia zo skúšky 5. získanie aspoň 56% (bodov) v súčte z celkového hodnotenia za semester a skúšku podľa platnej klasifikačnej stupnice na FIIT STU"
+    },
+    "ciel_predmetu": "Študenti získajú komplexné pochopenie dátovej vedy vrátane základných konceptov a techník analýzy dát. Budú si uvedomovať fungovanie týchto techník a rozvinú si intuitívny zmysel pre vybudovanie inteligentných aplikácií založených na dátovom prístupe. Okrem toho získajú vhľad do typov otázok, ktoré možno riešiť prostredníctvom analýzy dát, a budú schopní aplikovať a vyhodnocovať metódy strojového učenia. Špeciálny dôraz je kladený na analýzu a predspracovanie dát, s pokrytím základných metód strojového učenia, ich vyhodnotenia a porovnania."
+  },
+  {
+    "kod": "ICP_B",
+    "nazov": "Interakcia človeka s počítačom",
+    "garantuje": "prof. Ing. Vanda Benešová, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "V priebehu semestra bude: jeden priebežný test za max. 10 bodov, úlohy a aktivita na cvičeniach ohodnotené max. 40-timi bodmi. V skúškovom období bude záverečná skúška za max. 50 bodov. Na získanie hodnotenia A je potrebné získať najmenej 92 bodov, na získanie hodnotenia B najmenej 83 bodov, na hodnotenie C najmenej 74 bodov, na hodnotenie D najmenej 65 bodov a na hodnotenie E najmenej 56 bodov. Kredity sa neudelia študentovi, ktorý získal behom semestra menej ako 25 bodov. Jedná sa o body z priebežného testu plus body za úlohy a aktivitu na cvičeniach.",
+      "zaverecne": "Priebežný test 10 % Hodnotenie úloh a aktivity na cvičeniach 40% Záverečné hodnotenie: záverečný test 50%"
+    },
+    "ciel_predmetu": "Cieľom absolvovania tohto vyučovacieho predmetu je získať teoretické a praktické znalosti z oblasti interakcie človeka s počítačom ako i interakcie s technickými systémami celkovo. Predovšetkým osvojiť si metodiku základných princípov použiteľnosti a pravidiel návrhu a testovania používateľského rozhrania. V menších projektoch návrhov používateľského rozhrania sa študenti naučia aplikovať princípy iteratívneho návrhu používateľského rozhrania a využívať pritom získané teoretické vedomosti."
+  },
+  {
+    "kod": "KOD_I",
+    "nazov": "Kódovanie",
+    "garantuje": "RNDr. Karla Čipková, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Priebežné testy a individuálne projekty – 50% z celkového hodnotenia",
+      "zaverecne": "Skúška – 50% z celkového hodnotenia"
+    },
+    "ciel_predmetu": "Cieľom predmetu je poskytnúť študentom úvodný kurz do kódovania. V oblasti nerovnomerných kódov je rozobraná problematika efektívnosti kódov. Študenti sa zoznámia so Shannon-Fanovými kódmi a s Huffmanovými kódmi. Blokové kódy sú reprezentované lineárnymi kódmi. Cieľom je poskytnutie základného obrazu o kódoch detegujúcich chyby a o samoopravných kódoch. Zvláštnu časť predstavujú perfektné kódy. Reed-Mullerove kódy reprezentujú lineárne kódy schopné opravovať vopred stanovený počet chýb. Kurz vrcholí cyklickými kódmi a ich špeciálnym prípadom – BCH-kódmi."
+  },
+  {
+    "kod": "KSS_I",
+    "nazov": "Komunikačné služby a siete",
+    "garantuje": "doc. Ing. Peter Trúchly, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Podmienkou pre absolvovanie predmetu je splnenie požiadaviek na pripustenie ku skúške a absolvovanie záverečného testu. Pre úspešné pripustenie ku skúške je nutné vypracovať semestrálny projekt a absolvovať praktický test zo sieťovej komunikácie a získať minimálne 17 bodov. Skúška je realizovaná písomnou formou. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Kritéria hodnotenia: – semestrálny projekt – 12% – praktický test – 18% – skúška (záverečný test) – 70%"
+    },
+    "ciel_predmetu": "Získať vedomosti o bezpečnostných službách v sieťach najmä na sieťovej vrstve, o službách zabezpečenia kvality sieťovej premávky, o sieťovom manažmente a výkonnosti transportných protokolov. Získať zručnosti v konfigurovaní sieťových uzlov pre mnohé služby, napr. IPsec, NAT, QoS správu radov, sieťový manažment."
+  },
+  {
+    "kod": "KPUP_B",
+    "nazov": "Kreatívny písomný a ústny prejav",
+    "garantuje": "PhDr. Jakub Prokeš",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent musí vypracovať všetky časti projektu podľa zadania a odovzdať ich v priebehu obdobia výučby. V opačnom prípade, študent bude hodnotený známkou FX. Nenulový počet bodov študent môže získať len za časti projektu odovzdané najneskôr v stanovených termínoch požadovaným spôsobom. Študent, ktorý sa dopustí plagiátorstva v projekte v hocijakom rozsahu, bude hodnotený známkou FX.",
+      "zaverecne": "Zložky hodnotenia predmetu sú nasledujúce: • kolaboratívny dramatický projekt: 40% • literárny projekt: 40% • práca na cvičeniach: 20%"
+    },
+    "ciel_predmetu": "Prostredníctvom techník príznačných pre umeleckú tvorbu predmet nenúteným spôsobom rozvíja schopnosti kreatívneho písomného a ústneho prejavu. Tieto sú nevyhnutné pri tvorbe efektívnych a atraktívnych technicky zameraných textov a prezentácií. V práci s písomným prejavom dôraz je na eliminácii spisovateľského bloku technikami kreatívneho písania. S ústnym prejavom sa pracuje prostredníctvom intrigujúcich dramatických situácií. Tie vlastne predstavujú vzory, ktoré sú – rovnako ako softvérové vzory – založené na konflikte protichodných síl, čo umožňuje priamy vhľad do ich podstaty."
+  },
+  {
+    "kod": "CRAESS_I",
+    "nazov": "Kryptografia a bezpečnosť vnorených systémov",
+    "garantuje": "Bc. Xiaolu Hou, Ph.D.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Laboratórne cvičenia a zadania na cvičeniach 60%, skúška 40%",
+      "zaverecne": "Laboratórne zadania a zadania na cvičeniach 60%, skúška 40%"
+    },
+    "ciel_predmetu": "Modul sa zameriava na symetrické šifrovanie a rôzne bezpečnostné hrozby vo vnorených kryptografických implementáciách. Absolvovaním tohto kurzu sa študenti naučia implementovať kryptografické algoritmy do vnorených zariadení a poznajú najbežnejšie útoky na tieto implementácie. Študenti tiež získajú vedomosti o protiopatreniach na implementáciu bezpečných kryptografických algoritmov."
+  },
+  {
+    "kod": "KPAIS_I",
+    "nazov": "Kvalita programových a informačných systémov",
+    "garantuje": "doc. Ing. Lukáš Šoltés, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": ": projekt (25%), priebežný test (15%, min 7%), aktivita + praktické zadania(10%) min 28%",
+      "zaverecne": "záverečný test (50%)"
+    },
+    "ciel_predmetu": "Získať znalosti a metodické základy pre hodnotenie kvality informačných a programových systémov. Vedieť opísať postupy a metódy hodnotenia a zabezpečenia kvality a bezpečnosti informačných a programových systémov. Porozumieť štandardom v oblasti kvality a bezpečnosti informačných a programových systémov a získať praktické skúsenosti pri ich využívaní."
+  },
+  {
+    "kod": "KVANTP_I",
+    "nazov": "Kvantové počítanie",
+    "garantuje": "prof. RNDr. Vladimír Bůžek, DrSc.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "V predmete je možné získať 100 bodov. Počas semestra môže Študent získať 70 bodov a ďalších 30 bodov za skúšku. Semestrálne body sa delia na 4 x 5 bodov = 20 bodov za malé testy, 40 bodov za domáce úlohy, a max. 10 bodov za aktívnu účasť. Skúška pozostáva z písomnej a programovacej časti spolu za 30 bodov. Súčet bodov zo semestra a za skúšku bude určovať výslednú známku na základe kľúča: A: 92(.1)-100 bodov B: 83(.1)-92 bodov C: 74(.1)-83 bodov D: 65(.1)-74 bodov E: 55(.1)-65 bodov FX: 0 – 55 bodov",
+      "zaverecne": "Vypracovanie zadaní – 40% z celkového hodnotenia predmetu Priebežné testy – 20% z celkového hodnotenia predmetu Aktívna účasť – 10% z celkového hodnotenia predmetu Skúška – 30% z celkového hodnotenia predmetu"
+    },
+    "ciel_predmetu": "Študent po ukončení predmetu bude ovládať základné postupy pri programovaní kvantových počítačov, ktoré mu umožnia pochopiť jednoduché algoritmy a aplikácie z oblasti spracovania kvantovej informácie. Študent sa zároveň naučí využívať programovací balík Qiskit od IBM pod Pythonom a bude ho vedieť využiť na naprogramovanie nielen spomenutých algoritmov."
+  },
+  {
+    "kod": "ME_B",
+    "nazov": "Manažérska ekonómia",
+    "garantuje": "Ing. Veronika Mitková, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "3 priebežné písomné testy (33b + 33b + 34b) Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Záverečné hodnotenie je tvorené súčtom priebežných hodnotení. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom."
+    },
+    "ciel_predmetu": "Získať základné znalosti z manažérskej ekonómie. Porozumieť princípom rozhodnutí na makroekonomickej a mikroekonomickej úrovni. Dokázať vysvetliť procedúry, metódy a štrukturálne riešenia ekonomických problémov, ktoré sa zakladajú na aplikovaní matematických modelov v ekonómii. Získať skúsenosti v oblasti finančného investovania."
+  },
+  {
+    "kod": "MBVIT_B",
+    "nazov": "Manažment bezpečnosti v informačných technológiách",
+    "garantuje": "doc. Ing. Ladislav Hudec, CSc.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Hodnotí sa úroveň a aktivita na cvičeniach a vypracovanie zadaní – 35% z celkového hodnotenia predmetu. Oneskorené odovzdanie zadaní bude sankcionované bodovým postihom – odobratie 50% bodov/týždeň oneskorenia. Priebežné testy – 15% z celkového hodnotenia predmetu. Podmienkou účasti na skúške je získanie minimálne 50 % maximálneho priebežného bodového hodnotenia. Písomná skúška tvorí 50% celkového hodnotenia predmetu. Na úspešné ukončenie predmetu je potrebné získať minimálne 56% z maximálneho bodového hodnotenia skúšky.",
+      "zaverecne": "Vypracovanie zadaní – 35% z celkového hodnotenia predmetu. Priebežné testy – 15% z celkového hodnotenia predmetu. Skúška – 50% z celkového hodnotenia predmetu"
+    },
+    "ciel_predmetu": "Absolvovaním predmetu študent získa znalosti potrebné pre návrh systému riadenia bezpečnosti a zabezpečovanie jednotlivých oblastí riadenia bezpečnosti informačných technológií (IT) v praxi. Získa praktické poznatky pre činnosť v pozícii bezpečnostného manažéra, bezpečnostného manažéra IT ako aj špecialistu pre analýzu bezpečnostných rizík, plánovanie obnovy činnosti po havárii či budovanie bezpečnostného povedomia."
+  },
+  {
+    "kod": "MIB_I",
+    "nazov": "Manažment informačnej bezpečnosti",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Predmet je realizovaný seminárnou formou v rámci prednášok. Na základe prednášok študenti realizujú projekt, ktorý musí byť prevzatý. Študent môže za vyriešený projekt získať 40 bodov. Skúška je vykonaná písomnou formou za 60 bodov. Hodnotenie študenta je súčet získaných bodov za cvičenie a za skúšku. Ak študent získa najmenej 92 bodov je hodnotený klasifikačným stupňom A, ak získa najmenej 83 bodov je hodnotený klasifikačným stupňom B, ak získa najmenej 74 bodov je hodnotený klasifikačným stupňom C, ak získa najmenej 65 bodov je hodnotený klasifikačným stupňom D, ak získa najmenej 56 bodov je hodnotený klasifikačným stupňom E, ak získa menej ako 56 bodov je hodnotený klasifikačným stupňom FX.",
+      "zaverecne": "Predmet je realizovaný seminárnou formou v rámci prednášok. Na základe prednášok študenti realizujú projekt, ktorý musí byť prevzatý. Študent môže za vyriešený projekt získať 40 bodov. Skúška je vykonaná písomnou formou za 60 bodov. Hodnotenie študenta je súčet získaných bodov za cvičenie a za skúšku. Ak študent získa najmenej 92 bodov je hodnotený klasifikačným stupňom A, ak získa najmenej 83 bodov je hodnotený klasifikačným stupňom B, ak získa najmenej 74 bodov je hodnotený klasifikačným stupňom C, ak získa najmenej 65 bodov je hodnotený klasifikačným stupňom D, ak získa najmenej 56 bodov je hodnotený klasifikačným stupňom E, ak získa menej ako 56 bodov je hodnotený klasifikačným stupňom FX."
+    },
+    "ciel_predmetu": "Absolvovaním predmetu bude študent ovládať pokročilé metódy manažmentu a implementácie informačnej bezpečnosti."
+  },
+  {
+    "kod": "MTSOFT_I",
+    "nazov": "Manažment testovania softvéru",
+    "garantuje": "Ing. Marek Majerník",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Hodnotenie predmetu je rozdelené na 3 časti: • Testy – 40 bodov • Projekt – 20 bodov • Skúška – 40 bodov Hodnotenie práce na cvičeniach formou testu – 100 bodov. Hodnotenie sa bude robiť na nasledovných cvičeniach, každé za 10 bodov (minimálne 5 body). Rozdelenie testov: 1. Testovací proces – TEST1 2. Riziká – TEST2 3. Revízie – TEST3 4. Incident Manažment – TEST4 Rozdelenie zadaní (povinné): PROJEKT1 – vytvorenie hlavného testovacieho plánu – bude oznámený/upresnený na prednáške, bude ohodnotený 10 bodmi, min 10 strán, ktoré sa započítajú do celkového hodnotenia predmetu. Termín odovzdania projektu sú 3 týždne od zadania. PROJEKT 2 –vypracovanie úloh z nasledovných oblastí: • Analýza Rizik • Revízie • Incident manažment zo samoštúdia v písomnej forme za 10 bodov, min 15 strán. Odovzdanie projektu bude 3 týždne po zadaní. V prípade, že budete chýbať na uvedených cvičeniach, kontaktujte qmajernik@stuba.sk jaroslav@strharsky.com) a dohodnite si náhradné cvičenia/testy. Záverečná skúška v písomnej forme za najviac 40 bodov, minimálne 22 bodov. Súčet môže dosiahnuť najviac 40+20+40=100 bodov a z toho sa určuje konečná známka podľa klasifikačnej stupnice v platnom študijnom poriadku.",
+      "zaverecne": "Hodnotenie predmetu je rozdelené na 3 časti: • Testy – 40 bodov • Projekt – 20 bodov • Skúška – 40 bodov Hodnotenie práce na cvičeniach formou testu – 100 bodov Hodnotenie sa bude robiť na nasledovných cvičeniach, každé za 10 bodov (minimálne 5 body). Rozdelenie testov: 1. Testovací proces – TEST1 2. Riziká – TEST2 3. Revízie – TEST3 4. Incident Manažment – TEST4 Rozdelenie zadaní (povinné): PROJEKT1 – vytvorenie hlavného testovacieho plánu, bude ohodnotený 10 bodmi, ktoré sa započítajú do celkového hodnotenia predmetu, min 10 strán. Termín odovzdania projektu sú 3 týždne od zadania. PROJEKT 2 –vypracovanie úloh z nasledovných oblastí: • Analýza Rizik • Revízie • Incident manažment zo samoštúdia v písomnej forme za 10 bodov, min 15 strán. Odovzdanie projektu bude 3 týždne po zadaní. V prípade, že budete chýbať na uvedených cvičeniach, kontaktujte qmajernik@stuba.sk (resp. jaroslav@strharsky.com) a dohodnite si náhradné cvičenia/testy. Záverečná skúška v písomnej forme za najviac 40 bodov, minimálne 22 bodov. Súčet môže dosiahnuť najviac 40+20+40=100 bodov a z toho sa určuje konečná známka podľa klasifikačnej stupnice v platnom študijnom poriadku."
+    },
+    "ciel_predmetu": "Cieľom tohto vyučovacieho predmetu je získať teoretické a praktické znalosti z oblasti manažmentu testovania softvéru. Po absolvovaní predmetu bude študent rozumieť procesu testovania z pohľadu riadenia testovania. Bude schopný získavať, analyzovať a kategorizovať požiadavky, riziká na proces testovania, kontrolovať a vyhodnocovať ich plnenie počas procesu testovania. Študent bude schopný navrhnúť hlavný plán testovania/harmonogram testovania softvéru, riadiť proces testovania (pomocou nástroja)."
+  },
+  {
+    "kod": "MTS_I",
+    "nazov": "Manažment v tvorbe softvéru",
+    "garantuje": "doc. Ing. Ján Lang, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "V priebehu semestra treba splniť nasledovné povinnosti: 1. Prezentácia na definovanú tému (max. 15 bodov). 2. Diskusia (max. 5 bodov). 3. Esej podľa definovanej témy (max. 50 bodov). Podmienky absolvovania predmetu (získania kreditov za predmet): 1. získanie aspoň 50% priebežného hodnotenia, tj. min. 35 bodov (podmienka získania zápočtu). 2. získanie aspoň 56% celkového hodnotenia, tj. min. 56 bodov. Udelenie finálnej známky podľa platnej stupnice: A – min. 92 bodov, B – min. 83 bodov, C – min. 74 bodov, D – min. 65 bodov, E – min. 56 bodov.",
+      "zaverecne": "1. hodnotenie počas semestra (vypracovanie semestrálnych zadaní): 70% 2. finálna skúška: 30%"
+    },
+    "ciel_predmetu": "Získať vedomosti z oblasti manažmentu v softvérovom inžinierstve. Zahŕňa znalosti, techniky a prostriedky nevyhnutné pri riadení projektov. Uvedomiť si vzťahy medzi softvérovým systémom a praxou v kontexte IT cieľov a stratégii spoločnosti. Vedieť opísať metódy vývoja softvérových systémov v tímoch, plánovanie vývoja, manažment rizík, manažment zmeny. Vedieť analyzovať a vyjadrovať sa k otázkam spojeným s kvalitou softvérového systému spolu so softvérovými metrikami a štandardami."
+  },
+  {
+    "kod": "MA_B",
+    "nazov": "Matematická analýza",
+    "garantuje": "doc. Ing. Zuzana Minarechová, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Dva testy počas semestra – maximálne 40 bodov. Záverečná skúška – maximálne 60 bodov. Celková známka z predmetu sa bude skladať z hodnotenia dvoch priebežných testov a hodnotenia písomnej skúšky. Známka sa určí podľa pravidiel daných študijným poriadkom STU. Na získanie kreditov za predmet je potrebných aspoň 56% z max. počtu bodov.",
+      "zaverecne": "Ukončenie predmetu: skúška Celková známka z predmetu sa bude skladať z hodnotenia dvoch priebežných testov a hodnotenia písomnej skúšky. Známka sa určí podľa pravidiel daných študijným poriadkom STU. Na získanie kreditov za predmet je potrebných aspoň 56% z max. počtu bodov."
+    },
+    "ciel_predmetu": "Študent v tomto predmete získa základy matematického myslenia. Po jeho absolvovaní vie používať diferenciálny a integrálny počet funkcií jednej reálnej premennej. Na konkrétnych matematických úlohách je schopný používať techniky matematickej analýzy a zvláda abstraktné matematické úvahy."
+  },
+  {
+    "kod": "ML1_B",
+    "nazov": "Matematická logika I",
+    "garantuje": "prof. RNDr. Martin Knor, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "V priebehu semestra budú dve písomné previerky po 20 bodov, v skúškovom období písomná skúška za 60 bodov. Na získanie hodnotenia A je potrebné získať najmenej 92 bodov, na získanie hodnotenia B najmenej 83 bodov, na hodnotenie C najmenej 74 bodov, na hodnotenie D najmenej 65 bodov a na hodnotenie E najmenej 56 bodov.",
+      "zaverecne": "Skúška – získanie najmenej 56 bodov z celkového počtu 100 bodov (známka E) takto: (a) dve písomky v priebehu semestra (2x20 bodov) 40% (b) skúška (60bodov) 60%."
+    },
+    "ciel_predmetu": "Získať znalosti z matematickej logiky, ktoré sú potrebné pre úspešné štúdium informatiky."
+  },
+  {
+    "kod": "MATHAI_I",
+    "nazov": "Matematika pre umelú inteligenciu",
+    "garantuje": "doc. Mgr. Monika Kováčová, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Priebežné hodnotenie: Počas semestra bude hodnotená jedna písomná práca a jeden aplikačný projekt. Pre absolvovanie predmetu je nutná dostatočná aktivita na výuke a odovzdanie projektu na akceptovateľnej úrovni. Podmienkou účasti na skúške je získanie minimálne 50 % z maximálneho priebežného bodového hodnotenia. Nenulový počet bodov študent môže získať len za časti odovzdané najneskôr v stanovených termínoch požadovaným spôsobom. Záverečné hodnotenie: Záverečná skúška preverí schopnosť aktívne používať preberané metódy, techniky a postupy vrátane základných algoritmov formou práce s konkrétnym modelom a/alebo dátovou množinou a interpretácie získaných výsledkov. Študent, ktorý sa dopustí plagiátorstva v predmete v ľubovoľnom rozsahu, bude hodnotený známkou FX.",
+      "zaverecne": "Hodnotenie v priebehu obdobia výučby predstavuje 50% celkového hodnotenia a pozostáva z týchto zložiek: – písomná práca – 30 bodov – projekt – 20 bodov Záverečné hodnotenie je realizované písomnou skúškou, ktorá predstavuje 50% celkového hodnotenia."
+    },
+    "ciel_predmetu": "Študent si doplní a rozšíri matematický background potrebný pre pochopenie argumentov a súvislosti. Následne získa zručnosti pri použití týchto výpočtových techník v doméne umelej inteligencie (AI). Študent získa vedomosti a doplňujúce znalosti z matematickej analýzy pre funkcie viac premenných, z pokročilej lineárnej algebry, z oblasti vektorového calculu a z oblasti Bayesovskej štatistiky. Doplní a upevní si pojmy a ich vzájomné vzťahy potrebné pre správne pochopenie algoritmov a postupov používaných v oblasti umelej inteligencie, neurónových sietí a machine learningu. Študent obsahovo zvládne diferenciálny počet funkcie viac premenných, pojmy, ich vzťahy a vlastnosti algebraických zobrazení, techniky maticovej dekompozície, manipulačné techniky z oblasti calculu vektorov, základy podmienenej (Bayesovskej) pravdepodobnosti a získa základný prehľad v oblasti optimalizačných techník. Dôraz je kladený predovšetkým na pochopenie základných pojmov a následne na ich praktické použitie formou implementácie výpočtových postupov v tvorbe algoritmov a heuristík na riešenie symbolicky definovaných problémov v týchto doménach. Študent sa zoznámi s princípmi základných algoritmov a bude ich schopný aktívne používať. Získa základné praktické skúsenosti v oblasti použitia týchto techník riešením konkrétnych modelových situácií. Zoznámi sa aj s manipulačnými/výpočtovými technikami, ktoré sú využívané v nadväzujúcich predmetoch tak, aby ich bol následne schopný aktívne používať."
+  },
+  {
+    "kod": "MIP_B",
+    "nazov": "Metódy inžinierskej práce",
+    "garantuje": "doc. Ing. Ján Lang, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. K tomu, pre úspešné ukončenie predmetu musí študent vypracovať všetky časti projektu podľa zadania a odovzdať ich v priebehu obdobia výučby. V opačnom prípade študent bude hodnotený známkou FX. Nenulový počet bodov študent môže získať len za časti projektu odovzdané najneskôr v stanovených termínoch požadovaným spôsobom. Študent, ktorý sa dopustí plagiátorstva v projekte v hocijakom rozsahu, bude hodnotený známkou FX. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom. Predmet končí klasifikovaným zápočtom.",
+      "zaverecne": "Hodnotenie v priebehu obdobia výučby predstavuje 100% celkového hodnotenia a pozostáva z týchto zložiek: 1. projekt (zadania, články) – 85% 2. riešenie úloh na cvičeniach – 15% Predmet končí klasifikovaným zápočtom podľa hodnotenia dosiahnutého v období výučby."
+    },
+    "ciel_predmetu": "Inžiniersky prístup k informatike predpokladá rozsiahlu prácu s najmä technickými informáciami. Predmet sa zameriava na inžiniersku (informačnú) gramotnosť: schopnosť pochopiť informáciu, interpretovať ju a aplikovať v danom kontexte vrátane odovzdania (formulovania) novej informácie. Taktiež sa zameriava na otázky efektívneho učenia sa. Predmet približuje základné pojmy informatiky a jej inštitucionálne zázemie. Predmet sa dotýka problematiky kreativity, podnikavosti, udržateľnosti a etiky, ako aj histórie informatiky a jej spoločenských súvislosti. Študenti nadobudnú predstavu o inžinierskom uvažovaní a získajú vedomosti o práci s informáciami a typickej organizácii technického textu a prezentácie, zručnosti v písomnom a ústnom vyjadrovaní, ako aj skúsenosti so zodpovedajúcimi nástrojmi. Získajú tiež zručnosti v oblasti uchovávania a správy informácií."
+  },
+  {
+    "kod": "MIKROP_B",
+    "nazov": "Mikropočítače",
+    "garantuje": "Ing. Katarína Jelemenská, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Hodnotí sa úroveň a aktivita na cvičeniach a vypracovanie elaborátov k zadaniam – 24 % z celkového hodnotenia predmetu. Oneskorené odovzdanie elaborátov bude sankcionované bodovým postihom – 50 % bodov/týždeň. Priebežný test – 16 % z celkového hodnotenia predmetu. Podmienkou účasti na skúške je odovzdanie všetkých elaborátov a získanie minimálne 56 % maximálneho bodového hodnotenia cvičení aj priebežného testu. Písomná skúška tvorí 60 % celkového hodnotenia predmetu. Na úspešné ukončenie predmetu je potrebné získať minimálne 56 % z maximálneho bodového hodnotenia skúšky.",
+      "zaverecne": "Vypracovanie zadaní – 24 % z celkového hodnotenia predmetu (max. 12 b) Priebežný test – 16 % z celkového hodnotenia predmetu (max. 8 b) Skúška – 60 % z celkového hodnotenia predmetu (max. 30 b)"
+    },
+    "ciel_predmetu": "Študent získa vedomosti o architektúre najrozšírenejších mikroprocesorov a mikrokontrolérov (jednočipových mikropočítačov určených na riadenie) popredných svetových výrobcov (INTEL, ARM, AVR, PIC). Vie pracovať s vybranými vývojovými platformami (Arduino, Raspberry Pi, EMPx86, EMPx51). Dokáže navrhnúť a zrealizovať adaptér pre pripojenie periférneho zariadenia a implementovať preň drajver. Dokáže navrhnúť, zrealizovať a oživiť mikropočítač s požadovanými parametrami s dôrazom na vnorené (embedded) aplikácie a Internet vecí (IoT). Získa praktické skúsenosti v oblasti oživovania hardvéru a ladenia firmvéru."
+  },
+  {
+    "kod": "MSOFT_B",
+    "nazov": "Modelovanie softvéru",
+    "garantuje": "Ing. Juraj Vincúr, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent musí vypracovať všetky časti projektu podľa zadania a odovzdať ich v priebehu obdobia výučby. V opačnom prípade študent bude hodnotený známkou FX. Nenulový počet bodov študent môže získať len za časti projektu odovzdané najneskôr v stanovených termínoch požadovaným spôsobom. Študent, ktorý sa dopustí plagiátorstva v projekte v hocijakom rozsahu, bude hodnotený známkou FX.",
+      "zaverecne": "Hodnotenie v priebehu obdobia výučby predstavuje 70% celkového hodnotenia a je plne založené na projektovej činnosti. Záverečné hodnotenie je realizované písomnou skúškou, ktorá predstavuje 30% celkového hodnotenia."
+    },
+    "ciel_predmetu": "Predmet sa zameriava na vyjadrenie softvéru na všetkých úrovniach vývoja adekvátnymi modelmi. Každý model softvéru od iniciálnej špecifikácie po implementáciu možno vnímať ako špecifikáciu, a celý proces vývoja softvéru ako zjemňovanie alebo konkretizáciu špecifikácie. Špeciálna pozornosť je venovaná prípadom použitia a jazyku UML, ale predmet približuje aj formálne prístupy k modelovaniu softvéru."
+  },
+  {
+    "kod": "NAVPH_I",
+    "nazov": "Návrh a vývoj počítačových hier",
+    "garantuje": "Mgr. Michal Ferko, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "1. Projekt : 50% 2. Rozprava k projektu : 20% 3. Skúška (elektronický test) : 30% Na absolvovanie predmetu je potrebné získať minimálne 56%",
+      "zaverecne": "1. Projekt : 50% 2. Rozprava k projektu : 20% 3. Skúška (elektronický test) : 30% Na absolvovanie predmetu je potrebné získať minimálne 56%"
+    },
+    "ciel_predmetu": "Tento kurz uvádza základy programovania, vývoja a dizajnu počítačových hier. Naučíte sa kľúčové pojmy týkajúce sa vývoja videohier – 2D a 3D hry, hry pre viacerých hráčov, umelú inteligenciu v počítačových hrách, fyzikálne enginy, animácie, základy dizajnovania hier a vývoj hier pomocou \" Unity engine\"."
+  },
+  {
+    "kod": "NDIGS_B",
+    "nazov": "Návrh digitálnych systémov",
+    "garantuje": "doc. Ing. Lukáš Kohútka, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent musí vypracovať všetky časti projektu podľa zadania a odovzdať ich v priebehu obdobia výučby. V opačnom prípade, študent bude hodnotený známkou FX. Nenulový počet bodov študent môže získať len za časti projektu odovzdané najneskôr v stanovených termínoch požadovaným spôsobom. Študent, ktorý sa dopustí plagiátorstva v predmete v hocijakom rozsahu, bude hodnotený známkou FX. V priebehu semestra je možné získať celkovo 50 bodov, konkrétne za: – vypracovanie malých zadaní – 10 bodov (5-krát 2 body) – semestrálny projekt – 40 bodov Termíny: – malé zadania – prvých 5 týždňov – semestrálny projekt – 12. týždeň Podmienkou na pripustenie ku skúške je získať minimálne 25 bodov z 50 a zároveň nemať žiadnu neospravedlnenú absenciu. Skúška – 50 bodov. Na úspešné ukončenie predmetu je potrebné získať minimálne 56 bodov z maximálneho bodového hodnotenia (zo 100 bodov), z toho minimálne 10 bodov za skúšku.",
+      "zaverecne": "Malé zadania – 10% z celkového hodnotenia predmetu. Semestrálny projekt – 40% z celkového hodnotenia predmetu. Skúška – 50% z celkového hodnotenia predmetu."
+    },
+    "ciel_predmetu": "Predmet je venovaný základným prostriedkom pre formálnu špecifikáciu a modelovanie digitálnych systémov a ich komunikačných rozhraní. Podrobnejšie sa zaoberá štandardnými jazykmi RTL pre opis technických prostriedkov digitálnych systémov – Verilog a SystemVerilog, špecifikačným nástrojom na opis správania rozličných počítačových, komunikačných a bezpečnostných systémov, opisom komunikačných rozhraní, verifikáciou RTL opisu digitálneho systému na základe špecifikácie požiadaviek a syntézou RTL opisu digitálneho systému do technológie hradlových polí (FPGA). Poznatky získané z tohto predmetu sú vhodné nielen pre hardvérovo-zameraných študentov, ale aj pre zameranie počítačové a komunikačné siete, počítačová bezpečnosť alebo umelá inteligencia. Úspešné absolvovanie predmetu vyžaduje poznatky z logických systémov a základné poznatky z matematickej logiky."
+  },
+  {
+    "kod": "NSIETE_I",
+    "nazov": "Neurónové siete",
+    "garantuje": "prof. Ing. Vanda Benešová, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Priebežné hodnotenie: Hodnotenie na cvičeniach (min 2/7b) 3 projekty počas semestra (min 11/38b) Priebežný test (min 3/15b) Je potrebné získať aspoň 16 bodov zo 60. Skúška: písomná skúška (min 5/40 b)",
+      "zaverecne": "Hodnotenie počas semestra 3 priebežné zadania na prvých cvičeniach: 7% 3 projekty v tímoch vo dvojiciach: 38% Priebežný test počas semestra: 15% Skúška písomná skúška: 40%"
+    },
+    "ciel_predmetu": "Po absolvovaní predmetu bude študent/ka rozumieť základným princípom konekcionizmu (umelých neurónových sietí), poznat' základné modely neurónových sietí a vedieť ich vhodne použiť pri riešení rôznych úloh (napr. rozpoznávanie obrazcov, klasifikácia, predikcia časových radov, zapamätávanie vzorov a iných). Prednášky sú kombinované s počítačovým modelovaním na cvičeniach. Pre absolvovanie predmetu sú potrebné vedomosti z matematiky v rozsahu predmetu \"Matematika pre umelú inteligenciu\"."
+  },
+  {
+    "kod": "NUMA_I",
+    "nazov": "Numerická matematika",
+    "garantuje": "doc. Mgr. Monika Kováčová, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Priebežné hodnotenie: Počas semestra budú hodnotené dve písomné práce. Pre absolvovanie predmetu je nutná dostatočná aktivita na výuke. Podmienkou účasti na skúške je získanie minimálne 50 % z maximálneho priebežného bodového hodnotenia. Nenulový počet bodov študent môže získať len za časti odovzdané najneskôr v stanovených termínoch požadovaným spôsobom. Záverečné hodnotenie: Záverečná skúška preverí schopnosť aktívne používať preberané metódy, techniky a postupy vrátane základných algoritmov formou práce s konkrétnym modelom a/alebo dátovou množinou a interpretácie získaných výsledkov. Študent, ktorý sa dopustí plagiátorstva v predmete v ľubovoľnom rozsahu, bude hodnotený známkou FX.",
+      "zaverecne": "Hodnotenie v priebehu obdobia výučby predstavuje 50% celkového hodnotenia a pozostáva z dvoch písomných prác za 50 bodov. Záverečné hodnotenie je realizované písomnou skúškou, ktorá predstavuje 50% celkového hodnotenia."
+    },
+    "ciel_predmetu": "Študent má prehľad o základných pojmoch a metódach numerickej matematiky z pohľadu aplikácií vedecko-technických výpočtov (Scientific Computing) v doméne Machine Learningu. Získané vedomosti vie aplikovať na implementáciu takýchto výpočtov a zvláda diferenciálnu diagnostiku pre výber vhodnej voľby existujúcich prostriedkov na realizáciu výpočtu. Študent získa vedomosti a doplňujúce znalosti z teórie chýb a ich šírenia pri vedecko-technických výpočtoch, z oblasti riešenia nelineárnych rovníc a sústav rovníc, z oblasti optimalizačných techník, z oblasti riešenia veľkých sústav lineárnych rovníc a z techník ako implementovať diferenciálny a integrálny calcul do numerických výpočtov. Študent získa taktiež základný prehľad v oblasti interpolačných a aproximačných techník na reálnych dátach a ich implementácie do výpočtov. Dôraz je kladený predovšetkým na pochopenie základných pojmov a následne na ich praktické použitie formou implementácie výpočtových postupov v tvorbe algoritmov a heuristík na riešenie aplikačných problémov v doméne scientific computing. Študent sa zoznámi s princípmi základných algoritmov a bude ich schopný aktívne používať. Získa základné praktické skúsenosti v oblasti použitia týchto techník riešením konkrétnych modelových situácií. Zoznámi sa aj s manipulačnými/výpočtovými technikami, ktoré sú využívané v nadväzujúcich predmetoch tak, aby ich bol následne schopný aktívne používať."
+  },
+  {
+    "kod": "OZNAL_I",
+    "nazov": "Objavovanie znalostí",
+    "garantuje": "doc. Mgr. Michal Kováč, MSc., PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Študent je hodnotený na základe piatich rýchlych testov (5x 5b, celkovo 25b, podmienka udelenia zápočtu je získanie aspoň 10b, 40%), ktoré hodnotia momentálne znalosti z prednášanej alebo cvičenej látky, jedného semestrálneho projektu (40b, podmienka udelenia zápočtu je získanie aspoň 26b, 65%) a záverečnej písomnej skúšky (35b, prah úspešnosti je 19,25b, 55%).",
+      "zaverecne": "praktické znalosti z dolovania dát vo forme priebežných testov: 65% skúška: 35%"
+    },
+    "ciel_predmetu": "Predmet je zameraný na to, aby absolventi inžinierskeho štúdia získali zručnosti pri riešení komplexných problémov pomocou metód strojového učenia a chápali širšie spoločenské a environmentálne dopady svojej práce. Dôraz kladieme na efektívnu komunikáciu, tímovú prácu a praktickosť navrhnutých aplikácií."
+  },
+  {
+    "kod": "OOP_B",
+    "nazov": "Objektovo-orientované programovanie",
+    "garantuje": "doc. Ing. Ján Lang, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent musí vypracovať všetky časti projektu podľa zadania a odovzdať ich v priebehu obdobia výučby. V opačnom prípade, študent bude hodnotený známkou FX. Nenulový počet bodov študent môže získať len za časti projektu odovzdané najneskôr v stanovených termínoch požadovaným spôsobom. Študent, ktorý sa dopustí plagiátorstva v predmete v hocijakom rozsahu, bude hodnotený známkou FX.",
+      "zaverecne": "Hodnotenie v priebehu obdobia výučby predstavuje 60% celkového hodnotenia a pozostáva z týchto zložiek: – riešenie úloh na cvičeniach – 10% z celkového hodnotenia – projekt – 30% z celkového hodnotenia – Test – 20% z celkového hodnotenia Pre úspešné absolvovanie predmetu je potrebné získať minimálne 56% z hodnotenia v priebehu obdobia výučby a zároveň je potrebné získať minimálne 40% z hodnotenia testu počas priebehu obdobia výučby. Záverečné hodnotenie je realizované písomnou skúškou, ktorá predstavuje 40% celkového hodnotenia."
+    },
+    "ciel_predmetu": "V predmete sa preberá objektovo-orientované programovanie a programovací jazyk Java, ako aj základy objektovo-orientovanej analýzy a návrhu. Predmet poskytuje prehľad iných objektovo-orientovaných jazykov a pohľad na paradigmy vývoja softvéru vôbec, znovupoužitie a návrhové vzory. Predmet vyžaduje základné vedomosti o programovaní."
+  },
+  {
+    "kod": "OANGL_D",
+    "nazov": "Odborná angličtina",
+    "garantuje": "Mgr. Barbara Drnajová",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Samostatná práca, odovzdanie nahrávky prezentácie dizertačnej témy (40 bodov/minimum 56%) Skúška(60 bodov/minimum 56%)",
+      "zaverecne": "Zvládnutie prezentácie zo svojho odboru spojenej s diskusiou. Zvládnutie práce s odborným textom. Zvládnutie praktického používania gramaticko syntaktických a lexikálnych konštrukcií v akademickom kontexte."
+    },
+    "ciel_predmetu": "Študenti získajú zručnosti ústnej a písomnej komunikácie v anglickom jazyku v oblasti akademických a profesijných potrieb študentov doktorandského štúdia."
+  },
+  {
+    "kod": "OPP_I",
+    "nazov": "Odborná pedagogická práca",
+    "garantuje": "Ing. Katarína Jelemenská, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Študenti sa prihlasujú na prax vo vybraných predmetoch bakalárskeho študijného programu. Zápis predmetu je podmienený výberom. Hodnotí sa aktivita študenta, príprava, kvalita výučby a príprava nových vzdelávacích aktivít na základe konzultácií s vedúcim cvičení, vyhotovenie vzdelávacieho videa a záverečný test. Podmienkou absolvovania predmetu je 100% účasť na odbornej praxi, účasť a aktivita na seminároch, vyhotovenie vzdelávacieho videa v stanovenom termíne a hodnotenie aspoň 56 percent zo záverečného testu. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Hodnotí sa aktivita študenta, príprava, kvalita výučby a príprava nových vzdelávacích aktivít na základe konzultácií s vedúcim cvičení, vyhotovenie vzdelávacieho videa a záverečný test."
+    },
+    "ciel_predmetu": "Študenti nadobudnú teoretické základy pedagogiky a vysokoškolskej didaktiky. Získajú poznatky o vyučovacích metódach ako aj o organizačných formách vyučovacieho procesu. Naučia sa využívať taxonómie vzdelávacích cieľov a vhodnú formu pedagogickej komunikácie. Študenti získajú praktické skúsenosti z využívania svojich vedomostí, schopností a zručností pri riešení reálnych problémov v pedagogickom procese. Študenti dokážu vysvetľovať preberané učivo, zadávať a hodnotiť projekty v rámci cvičení, pripraviť novú prednášku, cvičenie alebo zadanie pre študentov v bakalárskom študijnom programe."
+  },
+  {
+    "kod": "OS_B",
+    "nazov": "Operačné systémy",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Požaduje sa aktívna účasť na povinných cvičeniach. Ďalej sa požaduje vykonanie a odovzdanie dvoch priebežných testov (hodnotenie 20 + 20 bodov). Celkové priebežné hodnotenie tvorí súčet bodov za tieto testy, t.j. spolu max. 40 bodov. Podmienkou pre pripustenie ku skúške je zisk aspoň 20 bodov. Záverečná písomná skúška pozostáva z teoretických otázok a príkladov. Na úspešné absolvovanie skúšky je potrebné získať aspoň 30 bodov. Za skúšku je možné získať spolu 60 bodov. Celkové hodnotenie tvorí súčet bodov z priebežného hodnotenia a záverečnej skúšky. Výsledná známka je daná aktuálnym študijným poriadkom. Kredity sa neudelia študentovi, ktorý celkovo získa menej ako 56 bodov.",
+      "zaverecne": "Počas semestra je možné získať 40 bodov, čo predstavuje 40% celkového hodnotenia. Minimum potrebné na pripustenie ku skúške je 20 bodov. Záverečná písomná skúška predstavuje zostávajúcich 60% celkového hodnotenia. Skúška pozostáva z teoretických otázok a príkladov, pričom na jej úspešné absolvovanie je potrebné získať aspoň 30 bodov. Z celkovej sumy bodov sa určí výsledná známka na základe štandardnej stupnice uvedenej v študijnom poriadku."
+    },
+    "ciel_predmetu": "Cieľom predmetu je: -získať znalosti z princípov konštrukcie operačných systémov, -pochopiť algoritmy pre správu paralelných procesov, -pochopiť algoritmy pre prideľovanie pamäti, -pochopiť fungovanie súborových systémov, -pochopiť fungovanie a správu vstupno/výstupných zariadení, -naučiť sa pracovať s operačným systémom typu Linux prostredníctvom príkazového riadku, vrátane písania skriptov."
+  },
+  {
+    "kod": "PENTEST_I",
+    "nazov": "Penetračné testovanie",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Predmet je realizovaný seminárnou formou v rámci prednášok. Na základe prednášok študenti realizujú projekt, ktorý musí byť prevzatý. Študent môže za vyriešený projekt získať 40 bodov. Skúška je vykonaná písomnou formou za 60 bodov. Hodnotenie študenta je súčet získaných bodov za cvičenie a za skúšku. Ak študent získa najmenej 92 bodov je hodnotený klasifikačným stupňom A, ak získa najmenej 83 bodov je hodnotený klasifikačným stupňom B, ak získa najmenej 74 bodov je hodnotený klasifikačným stupňom C, ak získa najmenej 65 bodov je hodnotený klasifikačným stupňom D, ak získa najmenej 56 bodov je hodnotený klasifikačným stupňom E, ak získa menej ako 56 bodov je hodnotený klasifikačným stupňom FX.",
+      "zaverecne": "Predmet je realizovaný seminárnou formou v rámci prednášok. Na základe prednášok študenti realizujú projekt, ktorý musí byť prevzatý. Študent môže za vyriešený projekt získať 40 bodov. Skúška je vykonaná písomnou formou za 60 bodov. Hodnotenie študenta je súčet získaných bodov za cvičenie a za skúšku. Ak študent získa najmenej 92 bodov je hodnotený klasifikačným stupňom A, ak získa najmenej 83 bodov je hodnotený klasifikačným stupňom B, ak získa najmenej 74 bodov je hodnotený klasifikačným stupňom C, ak získa najmenej 65 bodov je hodnotený klasifikačným stupňom D, ak získa najmenej 56 bodov je hodnotený klasifikačným stupňom E, ak získa menej ako 56 bodov je hodnotený klasifikačným stupňom FX."
+    },
+    "ciel_predmetu": "Absolvovaním predmetu bude študent ovládať pokročilé metódy manažmentu a implementácie informačnej bezpečnosti."
+  },
+  {
+    "kod": "PKS_B",
+    "nazov": "Počítačové a komunikačné siete",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "priebežný test, hodnotenie projektov riešených v rámci cvičenia",
+      "zaverecne": "záverečný test"
+    },
+    "ciel_predmetu": "Pochopiť základné koncepcie počítačových sietí, komunikačných funkcií a protokolov. Vedieť popísať sieťové modely RM OSI, TCP/IP a komunikácie v TCP/IP sieťach.Získať znalosti o architektúrach počítačových sietí LAN a WAN (dôraz kladený najmä na Ethernet siete). Zvládnuť IP adresovanie a smerovanie v sieťach. Získať praktické skúsenosti v oblasti tvorby sieťových analyzátorov a sieťovej komunikácie."
+  },
+  {
+    "kod": "PVID_I",
+    "nazov": "Počítačové videnie",
+    "garantuje": "prof. Ing. Vanda Benešová, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "V priebehu semestra bude: jeden priebežný test za max. 10 bodov, samostatný semestrálny projekt ohodnotený max. 40-timi bodmi. V skúškovom období bude záverečná skúška za max. 50 bodov. Na získanie hodnotenia A je potrebné získať najmenej 92 bodov, na získanie hodnotenia B najmenej 83 bodov, na hodnotenie C najmenej 74 bodov, na hodnotenie D najmenej 65 bodov a na hodnotenie E najmenej 56 bodov. Kredity sa neudelia študentovi, ktorý získal behom semestra menej ako 25 bodov. Jedná sa o body z priebežného testu plus body zo semestrálneho projektu.",
+      "zaverecne": "Priebežný test 10 % Samostatný semestrálny projekt 40% Záverečné hodnotenie: záverečný test 50%"
+    },
+    "ciel_predmetu": "Po absolvovaní kurzu budú študenti ovládať teoretické základy digitálneho spracovania obrazu, budú schopní aplikovať získané vedomosti pri riešení praktických úloh počítačového videnia na strednej úrovni obtiažnosti, budú ovládať teóriu i použitie metód počítačového videnia ako napr. segmentácie, detekcie a rozpoznávanie objektov v obraze a vo videu, sledovanie pohybu a pod. V priebehu semestra budú študenti pracovať na projekte, kde budú samostatne riešiť úlohy počítačového videnia s podporou knižnice OpenCV."
+  },
+  {
+    "kod": "PAM_B",
+    "nazov": "Podnikanie a manažment",
+    "garantuje": "doc. Ing. Monika Zatrochová, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Študent v rámci predmetu absolvuje prednášky a seminárne cvičenia. Seminárne cvičenia sú rozdelené na výpočtové a simulačné. V rámci výpočtových cvičení si študent precvičí základné výpočty a praktické úlohy súvisiace s manažmentom podniku a so samotným podnikaním. V rámci simulačných cvičení si študent prakticky vyskúša a overí nadobudnuté vedomosti v manažérskej simulácii. Na simulácii pracuje v tíme a v konkurenčnom prostredí bojuje o prvenstvo na simulovanom trhu. Z dosiahnutých výsledkov simulácie spracujú jednotlivé tímy záverečnú správu, ktorú odprezentujú. Za záverečnú správu a prezentáciu môže študent získať 30 bodov. Predpokladom pre vykonanie skúšky je absolvovanie výpočtových cvičení a simulácie , vrátane spracovania a prezentovania záverečnej správy. Skúška je písomný test, ktorý pozostáva z teoretických otázok a krátkych príkladov. Skúška je hodnotená 70 bodmi. spolu za seminárne cvičenia a skúšku študent získava 100 bodov. Záverečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Seminárne cvičenia: 30 bodov Skúška v skúšobnom období: * písomný test 70 bodov"
+    },
+    "ciel_predmetu": "Poskytnúť základné poznatky o podniku, podnikaní a manažmente podniku a s využitím aktívnych foriem výučby prispieť k rozvoju podnikateľského myslenia a základných manažérskych zručností potrebných pre smerovanie podniku k jeho dlhodobej úspešnosti."
+  },
+  {
+    "kod": "PDT_I",
+    "nazov": "Pokročilé databázové technológie",
+    "garantuje": "doc. Ing. Rastislav Bencel, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Aktívna účasť na cvičeniach, vypracovanie a odovzanie všetkých zadaní s minimálnou úrovňou kvality v stanovených termínoch + osobne na konzultácii. Získanie aspoň 25 bodov (z možných 50) za zadania v priebehu semestra. Získanie aspoň 56 bodov z celkového hodnotenia (zadania max 50 + 10 bonus, skúška 50).",
+      "zaverecne": "Skúška – písomný test."
+    },
+    "ciel_predmetu": "Študent získa vedomosti o princípoch spracovania SQL dopytov v prostredí relačnej databázy, rozumie spôsobu ako plánovač transformuje logický SQL dopyt do konkrétneho plánu vykonávania a rozumie jednotlivým krokom plánu, ich obmedzeniam, výhodám a nevýhodám. Rozumie rôznym spôsobom indexovania, vie použiť vhodný typ indexu vo vhodnej situácii a vie písať efektívne SQL dopyty. Študent dokáže použiť pokročilé vlastnosti relačných databáz: prácu s geografickými dátami, prácu s XML a JSON dátami a dokáže napísať zložitý rekurzívny SQL dopyt. Vie implementovať efektívne fulltextové vyhľadávanie v prostredí relačnej databázy ako aj v prostredí špecializovanej databázy Elasticsearch. Rozumie konceptu NoSQL databáz, ich výhodám a obmedzeniam a dokáže inžinierskym spôsobom vybrať vhodnú databázu pre konkrétny spôsob použitia."
+  },
+  {
+    "kod": "PMNIS_I",
+    "nazov": "Pokročilé metódy návrhu interaktívnych systémov",
+    "garantuje": "prof. Ing. Vanda Benešová, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": null,
+      "zaverecne": "Hodnotenie semestrálneho projektu a aktivity na cvičeniach: 70% Záverečné hodnotenie: záverečná skúška 30%"
+    },
+    "ciel_predmetu": "Rýchly pokrok v oblasti umelej inteligencie (AI) v posledných rokoch našiel svoje aplikačné uplatnenie aj v oblasti interakcie človeka s počítačom (HCI). Dobrá použiteľnosť a používateľský zážitok (UX) s rozhraniami implementujúcimi umelú inteligenciu sú kľúčové pre sprístupnenie širokého potenciálu novej technológie koncovým používateľom. Cieľom tohto kurzu je získať teoretické a praktické poznatky o pokročilých metódach návrhu používateľského zážitku a interakcie pre interaktívne systémy implementujúce umelú inteligenciu. Študenti sa budú zaoberať nasledujúcimi výskumnými témami: – Používanie techník a princípov umelej inteligencie pri návrhu interaktívnych systémov, – Prototypovanie a testovanie použiteľnosti rozhraní založených na umelej inteligencii v laboratóriu používateľského zážitku, – Analýza a modelovanie správania používateľov pri interakcii s rozhraniami založenými na umelej inteligencii, – Metodológie a dobrá prax v oblasti interakcie človeka s umelou inteligenciou. Študenti budú pracovať na výskumných projektoch zameraných na pokročilý návrh rozhraní implementujúcich umelú inteligenciu so zameraním na metodológie a dobrá prax v oblasti interakcie človeka s umelou inteligenciou."
+  },
+  {
+    "kod": "PAS_B",
+    "nazov": "Pravdepodobnosť a štatistika",
+    "garantuje": "doc. Mgr. Gabriela Czanner, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent musí absolvovať 2 semestrálne testy spolu za 40 bodov. Musí z nich získať aspoň 56% bodov.",
+      "zaverecne": "Semestrálne testy 40% Záverečná písomná skúška 60% Študent musí získať z testov aj zo záverečnej písomnej skúšky min. 56% Akákoľvek forma plagiátorstva má za následok hodnotenie FX"
+    },
+    "ciel_predmetu": "Cieľom predmetu je ovládanie popisovania stochastických javov matematickými prostriedkami. Získať vedomosti zo základov teórie pravdepodobnosti a o niektorých pravdepodobnostných modeloch. Vedieť aplikovať stochastické modely na niektorých vybraných štatistických metódach."
+  },
+  {
+    "kod": "PIKT_B",
+    "nazov": "Právo informačných a komunikačných technológií",
+    "garantuje": "doc. Mgr. Martin Daňko, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Podmienky pre absolvovanie predmetu sú aktívna účasť na seminároch, vypracovanie 2 prác za 3 bodov, písomná práca za 14 bodov. Nutnou podmienkou pre pripustenie k záverečnej písomnej skúške je získanie aspoň 15 bodov. Záverečná písomná skúška má hodnotu 80 bodov. Na získanie hodnotenia \"A\" je potrebné získať najmenej 92 bodov, na \"B\" najmenej 83 bodov, na \"C\" najmenej 74 bodov, na \"D\" najmenej 65 bodov a na \"E\" najmenej 56 bodov.",
+      "zaverecne": "Študent absolvuje predmet získaním aspoň 56 bodov, čím preukáže minimálnu potrebnú schopnosť orientovať sa v právnom systéme SR a právnymi normami súvisiacimi s informačnými technológiami."
+    },
+    "ciel_predmetu": "Cieľom predmetu je oboznámiť študenta s právnym poriadkom SR a jeho štruktúrou. Prostredníctvom predmetu sa študent postupne oboznámi s problematikou autorských práv a autorských zmlúv, elektronického obchodu, elektronického podpisu, ochrany osobných údajov v informačných systémoch a inými aspektmi právneho poriadku."
+  },
+  {
+    "kod": "PPINF_I",
+    "nazov": "Právo pre informatikov",
+    "garantuje": "doc. Mgr. Martin Daňko, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Počas semestra pracuje každý študent na individuálnom projekte. Za vypracovaný, predložený a učiteľom prevzatý projekt môže študent získať 30 bodov. Kredity sa neudelia študentovi, ktorý získal projektu menej ako 15 bodov. Skúška je vykonaná písomnou formou za 70 bodov. Hodnotenie študenta je súčet získaných bodov za projekt a za skúšku. Ak študent získa najmenej 92 bodov je hodnotený klasifikačným stupňom A, ak získa najmenej83 bodov je hodnotený klasifikačným stupňom B, ak získa najmenej 74 bodov je hodnotený klasifikačným stupňom C, ak získa najmenej 65 bodov je hodnotený klasifikačným stupňom D, ak získa najmenej 56 bodov je hodnotený klasifikačným stupňom E, ak získa menej ako 56 bodov je hodnotený klasifikačným stupňom FX.",
+      "zaverecne": "Počas semetra pracuje každý študent na individuálnom projekte. Za vypracovaný, predložený a učiteľom prevzatý projekt môže študent získať 30 bodov.Kredity sa neudelia študentovi, ktorý získal projektu menej ako 15 bodov. Skúška je vykonaná písomnou formou za 70 bodov. Hodnotenie študenta je súčet získaných bodov za projekt a za skúšku. Ak študent získa najmenej 92 bodov je hodnotený klasifikačným stupňom A, ak získa najmenej83 bodov je hodnotený klasifikačným stupňom B, ak získa najmenej74 bodov je hodnotený klasifikačným stupňom C, ak získa najmenej 65 bodov je hodnotený klasifikačným stupňom D, ak získa najmenej 56 bodov je hodnotený klasifikačným stupňom E, ak získa menej ako 56 bodov je hodnotený klasifikačným stupňom FX."
+    },
+    "ciel_predmetu": "Absolvovaním predmetu študent získa vedomosti z oblasti správneho, trestného, občianskeho a obchodného práva, zamerané na tie právne inštitúty, u ktorých z pohľadu výkonu predpokladaných činnosti absolventa fakulty v praxi (ako v pozícii zamestnanca, tak aj v pozícii podnikateľa) možno odôvodnene predpokladať ich najčastejšie využitie."
+  },
+  {
+    "kod": "PSIP_B",
+    "nazov": "Prepínanie a smerovanie v IP sieťach",
+    "garantuje": "prof. Ing. Pavel Čičák, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Semestrálny projekt – minimálne základná funkcionalita prepínača. Praktický test počas semestra – minimálne 10 bodov. Získanie z cvičení aspoň 25 bodov. Získanie celkovo aspoň 56 bodov.",
+      "zaverecne": "Semestrálny projekt – 25 bodov. Praktický test na cvičeniach – 25 bodov. Záverečná skúška – 50 bodov."
+    },
+    "ciel_predmetu": "Pochopiť princípy projektovania lokálnych počítačových sietí. Získať znalosti z manažmentu aktívnych sieťových prvkov na 2. a 3. vrstve RM OSI. Vedieť detailne popísať činnosť smerovacích protokolov RIP, OSPF single area, multi area, EIGRP, classfull vs classless smerovanie. Získať praktické skúsenosti z konfigurovania aktívnych sieťových prvkov."
+  },
+  {
+    "kod": "PSTAZ_I",
+    "nazov": "Priemyselná stáž",
+    "garantuje": "prof. Ing. Pavel Čičák, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Predmet je ukončený klasifikovaným zápočtom. Študent pracuje na zadanom probléme v reálnom prostredí firmy, kde vyskúša rôzne činnosti. Má mentora vo firme, s ktorým pravidelne konzultuje. V stanovených intervaloch vypracúva správu o vykonávaných činnostiach, získaných poznatkoch a výsledkoch. Celkovú správu obhajuje pred komisiou. Firma – na základe oslovenia po schálení projektového zámeru Študent – na základe prihlášky na konkrétnu tému po prijímacom pohovore",
+      "zaverecne": "Predmet je ukončený klasifikovaným zápočtom. Študent pracuje na zadanom probléme v reálnom prostredí firmy, kde vyskúša rôzne činnosti. Má mentora vo firme, s ktorým pravidelne konzultuje. V stanovených intervaloch vypracúva správu o vykonávaných činnostiach, získaných poznatkoch a výsledkoch. Celkovú správu obhajuje pred komisiou. Firma – na základe oslovenia po schálení projektového zámeru Študent – na základe prihlášky na konkrétnu tému po prijímacom pohovore"
+    },
+    "ciel_predmetu": "Študent získa poznatky o procesoch a postupoch súvisiacich s odborom, ktorý študuje v reálnom prostredí firmy. Zdokonalí svoje komunikačné schopnosti. Preukáže schopnosť pracovať v tíme. Naučí sa aplikovať princípy odboru, ktorý študuje, na inžinierskych úlohách."
+  },
+  {
+    "kod": "PRBIT_B",
+    "nazov": "Princípy bezpečnosti informačných technológií",
+    "garantuje": "Ing. Ján Laštinec, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Študent musí v rámci cvičení odovzdať všetky zadané úlohy a úlohy musia byť cvičiacim prevzaté. Za vyriešené úlohy môže získať 20 bodov. V rámci cvičení musí absolvovať priebežné testy s maximálnym ziskom 16 bodov. Na úspešné absolvovanie cvičení a pripustenie ku skúške musí študent dosiahnuť aspoň 18 bodov. V rámci projektu si študent vyberie bezpečnostný nástroj. Preštuduje si jeho vlastnosti, nainštaluje ho a vykoná experimenty na dokumentovanie jeho funkčnosti. O tejto činnosti spracuje a odovzdá správu v elektronickej forme. Za správu z riešenia projektu môže študent získať až 10 bodov, za prezentáciu výsledkov projektu až 4 body. Na úspešné absolvovanie projektu a pripustenie ku skúške musí študent dosiahnuť aspoň 7 bodov. Skúška je vykonaná písomnou formou (test) za 50 bodov. Hodnotenie študenta je súčet získaných bodov za cvičenie, projekt a za skúšku. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Práca na cvičeniach 20%; Priebežné testy 16% Projekt 14% Skúška 50%"
+    },
+    "ciel_predmetu": "Predpokladom úspešného absolvovania predmetu sú znalosti získané v predmetoch Princípy informačnej bezpečnosti, Operačné systémy, Databázové systémy a Počítačové a komunikačné siete. Absolvovaním predmetu bude študent ovládať koncepcie, metódy a prostriedky na zabezpečenie dôvernosti, integrity a dostupnosti aktív systémov na báze informačných technológií. Ďalej študent získa znalosti potrebné pri návrhu bezpečných počítačových a informačných systémov, pri analýzach rizík a audite bezpečnosti informačných systémov."
+  },
+  {
+    "kod": "PIB_B",
+    "nazov": "Princípy informačnej bezpečnosti",
+    "garantuje": "doc. Ing. Ladislav Hudec, CSc.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "V rámci seminárov študenti spracovávajú teoretické aspekty individuálnych bezpečnostných projektov. Študent v rámci seminára predloží špecifikáciu projektu (maximálne 4 body), prednesie dve správy (15 minútová prezentácia v Powerpointe) o dosiahnutom progrese (maximálne 3 body za každú správu). V rámci projektu študent vykoná experimenty s bezpečnostným nástrojom a výsledky dokumentuje v záverečnej správe projektu (maximálne 10 bodov). Na úspešné absolvovanie seminára a projektovej práce a pripustenie ku skúške musí študent dosiahnuť súhrnne aspoň 11 bodov. Skúška je písomnou formou (test). Výsledky testu predstavujú 60% výsledného hodnotenia. Hodnotenie študenta je súčet hodnotenia za seminár, za projekt a za skúšku. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Práca na seminároch 20%; Semestrálny projekt 20% Skúška 60%"
+    },
+    "ciel_predmetu": "Absolvovaním predmetu bude študent ovládať základné koncepcie a princípy informačnej bezpečnosti. Porozumie konceptu počítačovej bezpečnosti, hrozbám, útokom a aktívam a základným princípom bezpečnostného návrhu. Ďalej bude ovládať využívanie základných kryptografických nástrojov pri zaistení dôvernosti a autentizácia správ a digitálnych podpisov a manažment kľúča. Zoznámi sa s mechanizmami autentizácia používateľa založenej na heslách, na tokenoch a na biometrike. Ďalej sa zoznámi s riadením prístupu, s pojmami subjekt, objekt a prístupové práva a modelmi počítačovej bezpečnosti."
+  },
+  {
+    "kod": "PIS_B",
+    "nazov": "Princípy informačných systémov",
+    "garantuje": "doc. Ing. Fedor Lehocki, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "a.) Aktívna účasť na cvičeniach (prezentovanie priebežných výsledkov, iniciovanie diskusie zo strany študenta ohľadne zadaní) a vypracovanie zadaní – 50% z celkového hodnotenia predmetu. b.) Oneskorené odovzdanie zadaní bude sankcionované bodovým postihom – 50% bodov/týždeň. c.) Podmienkou účasti na skúške je získanie minimálne 50% z priebežného bodového hodnotenia zadaní. d.) Písomná skúška tvorí 50% celkového hodnotenia predmetu. e.) Na úspešné ukončenie predmetu je potrebné získať minimálne 56% z maximálneho bodového hodnotenia predmetu. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Vypracovanie zadaní – 50% z celkového hodnotenia predmetu. Skúška – 50% z celkového hodnotenia predmetu"
+    },
+    "ciel_predmetu": "Študent získa vedomosti o základných princípoch informačných systémov, distribuovanej architektúre, modelovaní biznis procesov, Process Driven Application Development, architektúre orientovanej na služby, webových službách, cloud computing-u, quantum computing-u."
+  },
+  {
+    "kod": "PPI_B",
+    "nazov": "Princípy počítačového inžinierstva",
+    "garantuje": "Ing. Katarína Jelemenská, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Hodnotí sa úroveň a aktivita na cvičeniach a vypracovanie zadaní – 35% z celkového hodnotenia predmetu. Oneskorené odovzdanie zadaní bude sankcionované bodovým postihom – 50% bodov/týždeň. Priebežné testy – 15% z celkového hodnotenia predmetu. Podmienkou účasti na skúške je získanie minimálne 50 % maximálneho priebežného bodového hodnotenia. Písomná skúška tvorí 50% celkového hodnotenia predmetu. Na úspešné ukončenie predmetu je potrebné získať minimálne 56% z maximálneho bodového hodnotenia skúšky.",
+      "zaverecne": "Vypracovanie zadaní – 35% z celkového hodnotenia predmetu. Priebežné testy – 15% z celkového hodnotenia predmetu. Skúška – 50% z celkového hodnotenia predmetu"
+    },
+    "ciel_predmetu": "Študent získa vedomosti o základných princípoch počítačového inžinierstva s dôrazom na návrh digitálnych systémov a architektúru počítača. Pochopí, ako pracuje hardvér počítača na najnižšej úrovni, aká je jeho organizácia a aká je úloha operačného systému."
+  },
+  {
+    "kod": "PPGSO_B",
+    "nazov": "Princípy počítačovej grafiky a spracovania obrazu",
+    "garantuje": "prof. Ing. Vanda Benešová, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "V priebehu semestra bude jeden priebežný písomný test za 10b, vypracováva sa projekt za 50b a riešia sa úlohy za 10b. Oneskorené odovzdanie projektu bude sankcionované bodovým postihom –50% bodov pre prvý kontrolný bod a –10b za každý začatý týždeň začínajúci dňom po termíne odovzdania projektu. Záverečná písomná skúška je za 30b, ktorej sa môže zúčastniť študent len ak získa minimálne 3b z úloh na cvičeniach a 3b z priebežného testu, a zároveň aspoň 10b zo súčtu bodov z úloh a testu, a zároveň získa aspoň 35b z projektu. Na získanie hodnotenia A je potrebné získať najmenej 92 bodov, na získanie hodnotenia B najmenej 83 bodov, na hodnotenie C najmenej 74 bodov, na hodnotenie D najmenej 65 bodov a na hodnotenie E najmenej 56 bodov, pričom zo záverečnej skúšky je potrebné získať minimálne 10b.",
+      "zaverecne": "Priebežný test (10%) úlohy na cvičeniach (10%) semestrálny projekt (50%) záverečná písomná skúška (30%)"
+    },
+    "ciel_predmetu": "Poskytnúť základné teoretické znalosti z oblastí 2D grafiky, spracovania obrazu, 3D grafiky, osvetlenia a animácie s dôrazom na ich praktické využitie pri návrhu aplikácií. Získať praktické skúsenosti s návrhom aplikácií, ktoré využívajú moderné grafické programové jednotky."
+  },
+  {
+    "kod": "PSI_B",
+    "nazov": "Princípy softvérového inžinierstva",
+    "garantuje": "Ing. Ivana Černáková, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Priebežná práca (projekt, prezentácia, diskusia) 70 % Záverečná písomná skúška 30 %",
+      "zaverecne": "Podmienky absolvovania predmetu – aktívna účasť na stretnutiach k projektu – odovzdanie výsledku projektu v súlade so stanovenými požiadavkami v požadovanej kvalite – získanie aspoň 56% celkového hodnotenia za predmet"
+    },
+    "ciel_predmetu": "Predmet sa zaoberá problematikou tvorby rozsiahlych softvérových systémov. Študenti sa oboznámia s procesom tvorby softvéru a etapamy jeho životného cyklu. Súčasťou je použitie CASE nástroja používaného v procese vývoja softvéru a základných modelov jazyka UML. Dôraz sa kladie najmä na analýzu a špecifikáciu požiadaviek. Predmet nevyžaduje žiadne zvláštne predbežné znalosti."
+  },
+  {
+    "kod": "PRIPOC_I",
+    "nazov": "Prírodou inšpirované počítanie",
+    "garantuje": "Ing. Marta Šoltésová Prnová, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Hodnotenie práce počas semestra – zadania (30% známky) Záverečná skúška 70% známky. Konečná známka sa určuje podľa klasifikačnej stupnice v platnom študijnom poriadku.",
+      "zaverecne": "Hodnotenie práce počas semestra – prezentácia 10 bodov, projekt 45 bodov (min. 24 bodov). Záverečná skúška 45 bodov. Konečná známka sa určuje podľa klasifikačnej stupnice v platnom študijnom poriadku."
+    },
+    "ciel_predmetu": "Cieľom tohto predmetu je pochopiť princípy prírodou inšpirovaných výpočtov so zameraním na objektovo-orientované počítanie. Študenti sa oboznámia so systémovou biologiou a biokybernetikou. Naučia sa pozerať na procesy v prírode z pohľadu teórie systémov. Tvorivým spôsobom aplikujú teoretické vedomosti pri riešení úloh a cvičení. Naučia sa robiť s novým programom, Powersim. Získané vedomosti sú uplatniteľné nielen pri riešení úloh z oblasti biológie, chémie a fyziky ale aj napríklad v ekonómii či riadení socio-ekonomických procesoch."
+  },
+  {
+    "kod": "PRPR_B",
+    "nazov": "Procedurálne programovanie",
+    "garantuje": "prof. Ing. Vanda Benešová, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na cvičeniach je povinná. Študent musí vypracovať všetky časti projektu/ov podľa zadania, odovzdať ich v priebehu obdobia výučby v stanovenom termíne a odovzdané zadanie obhájiť. V opačnom prípade, študent bude hodnotený známkou FX. Nenulový počet bodov študent môže získať len za prednesenie seminárnej témy a časti projektu odovzdané požadovaným spôsobom najneskôr v stanovených termínoch. Študent, ktorý sa dopustí plagiátorstva v projekte v hocijakom rozsahu, bude hodnotený známkou FX. Študent napĺňa podmienky absolvovania predmetu preukazovaním vlastných vedomostí. testy pri počítači: 14 bodov – 1. test: 5 bodov – 2. test: 9 bodov Projekty: – 1. verzia projektu: neskoré odovzdanie je penalizované, uznáva sa iba 80% zo získaných bodov – 2. verzia projektu: neskoré odovzdanie je penalizované, uznáva sa iba 80% zo získaných bodov – 3. verzia projektu: – prezentácia projektu Aktivita na cvičeniach max 5 bodov, min -2 body. Študent musí získať počas semestra minimálne 28 bodov aby mohol absolvovať písomnú časť skúšky. Záverečná skúška: 47bodov, treba získať min. 15 bodov zo skúšky aby bola písomná skúška akceptovaná. Záverečné hodnotenie: A <92-100 bodov>, B <83-91 bodov>, C <74-82 bodov>, D <65-73 bodov>, E <56-64 bodov>, FX <0-55 bodov>.",
+      "zaverecne": "Priebežné hodnotenie: – 2 počítačové testy (5% / 5b, 9% / 9b) – 1 projekt (34% / 32.5b(projekt) + 1.5b (prezentácia)) – aktivita na cvičení (5% / 5b). Študent musí získať počas semestra minimálne 28 bodov aby mohol absolvovať písomnú časť skúšky. Záverečná písomná skúška: (47% / 47b) treba získať min. 15 bodov zo skúšky aby bola písomná skúška akceptovaná."
+    },
+    "ciel_predmetu": "Cieľom predmetu je: – poskytnúť študentom základné znalosti z algoritmizácie a procedurálneho programovania, – naučiť študentov riešiť vybrané úlohy a naprogramovať ich v jazyku C."
+  },
+  {
+    "kod": "DSP_B",
+    "nazov": "Programovanie pre dátovú vedu",
+    "garantuje": "doc. Mgr. Michal Kováč, MSc., PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Účasť na prednáškach a cvičeniach je povinná. Študent je hodnotený na základe vypracovaných mini projektov – jeden projekt pre každý programovací jazyk, ktoré sa vyučujú v rámci predmetu. V rámci oboch projektov je cieľom vytvoriť funkčný program podľa zadania s dôrazom na špecifiká jednotlivých jazykov a možnosti ich využitia v oblasti vedeckých výpočtov.",
+      "zaverecne": "Hodnotenie študenta predstavuje súčet získaných bodov za projekty a za skúšku. Počas semestra študent môže získať 75 bodov, na skúške je hodnotený 25 bodmi. Na absolvovanie predmetu je potrebné získať minimálne 50% z každej časti. Študent, ktorý sa dopustí plagiátorstva v ľubovoľnom rozsahu, bude hodnotený známkou FX."
+    },
+    "ciel_predmetu": "Absolvovaním predmetu sa študent zoznámi s princípmi symbolického a funkcionálneho programovania a bude schopný ich praktického použitia v oblastiach vedeckých a analytických výpočtov."
+  },
+  {
+    "kod": "RUST_B",
+    "nazov": "Programovanie v jazyku Rust",
+    "garantuje": "doc. Ing. Kristián Košťál, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Znalosť programovania v C/C++ na úrovni mierne pokročilý je odporúčaná. Predmet je realizovaný formou prednášok, cvičení a projektovej/semestrálnej práce. Študenti realizujú 1 päťtýždňový projekt, ktorý musí byť odprezentovaný = 40% z celkového hodnotenia predmetu. Počas cvičení študenti pracujú na menších zadaniach, za ktoré je možné získať 10% z celkového hodnotenia predmetu. Podmienkou účasti na skúške je získanie minimálne 50 % maximálneho priebežného bodového hodnotenia. Písomná skúška tvorí 50% celkového hodnotenia predmetu. Na úspešné ukončenie predmetu je potrebné získať minimálne 50% z maximálneho bodového hodnotenia skúšky. Ak študent získa najmenej 92 bodov je hodnotený klasifikačným stupňom A, ak získa najmenej 83 bodov je hodnotený klasifikačným stupňom B, ak získa najmenej 74 bodov je hodnotený klasifikačným stupňom C, ak získa najmenej 65 bodov je hodnotený klasifikačným stupňom D, ak získa najmenej 56 bodov je hodnotený klasifikačným stupňom E, ak získa menej ako 56 bodov je hodnotený klasifikačným stupňom FX.",
+      "zaverecne": "Vypracovanie zadaní – 50% z celkového hodnotenia predmetu. Skúška – 50% z celkového hodnotenia predmetu."
+    },
+    "ciel_predmetu": "Študent získa hlbšie znalosti a zručnosti programovacieho jazyka Rust. Vie programovať vlastné aplikácie na serverovej báze, rozumie rozdielom medzi Rust a inými programovacími jazykmi a rozumie problémom programovacích jazykov, ktoré sa Rust snaží mitigovať. Absolvent spozná cenu využitia modulov a ich dopad na pamäťové a časové nároky vykonávania programu. Praktické ukážky budú multiplatformové."
+  },
+  {
+    "kod": "PAP_B",
+    "nazov": "Projektovanie aplikácií počítačov",
+    "garantuje": "prof. Ing. Pavel Čičák, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Cvičenia: Hodnotenie cvičení: – úroveň vypracovania a obhajoba projektu – max. – 40 bodov",
+      "zaverecne": "Skúška: Záverečný test pozostávajúci z otázok pokrývajúcich prednášanú problematiku. Test bude obsahovať jednu resp. viacero správnych odpovedí s príslušným bodovým ohodnotením. Hodnotenie testu: – max. – 60 bodov Celkové hodnotenie študenta: – cvičenia – 40% – skúška – 60%"
+    },
+    "ciel_predmetu": "Získať znalosti o tvorbe projektovej dokumentácie so zameraním na manažment kvality podľa noriem ISO, o projektovaní rôznych aplikácií výpočtovej techniky, najmä počítačových sietí vrátane riadenia technologických procesov a zariadení o prepojovaní počítača s reálnym prostredím vrátane sieťového. Pochopiť princípy navrhovania topológie infraštruktúry lokálnych sietí až po úroveň aktívnych prvkov."
+  },
+  {
+    "kod": "RREP_I",
+    "nazov": "Riadenie reputácie",
+    "garantuje": "Mgr. Karol Klobušický, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Predmet je ukončený skúškou. Študent vypracuje analýzu vybranej prípadovej štúdie týkajúcej sa reputácie firmy alebo organizácie v rozsahu cca 3 normostrán. HODNOTENIE PRÁCE: -Študenti dostanú za každú účasť na prednáškach a cvičeniach body. Spolu je tak možné získať 20 až 24 bodov. ( max možný počet ospravedlnených účastí je 4) -Počas cvičení a prednášok sa budú dať pribežne získať body za aktivitu. Spolu bude možné získať 12 bodov. -Na záver študenti vypracujú prezentáciu, za ktorú bude možné dostať 64 bodov, minimálny počet bodov je 24. – Pre získanie skúšky je potrebných CELKOVO min. 55 bodov – max 100 bodov ( hodnotí sa rozsah, celková úroveň práce, štrukturalizácia obsahu, čo najširší analytický prehľad a vlastné hodnotiace myšlienky) HODNOTENIE skúšky: A 92-100 B 83-91 C 74-82 D 65-73 E 56-64 FX 55-0",
+      "zaverecne": "Predmet je ukončený skúškou. Študent vypracuje analýzu vybranej prípadovej štúdie týkajúcej sa reputácie firmy alebo organizácie v rozsahu cca 3 normostrán. HODNOTENIE PRÁCE: Študenti dostanú za každú účastí na prednáškach a cvičeniach body. Spolu je tak možné získať 20 -24 bodov. ( max možný počet ospravedlnených účastí je 4) Počas cvičení a prednášok sa dajú pribežne získať body za aktivitu. Spolu bude možné získať 12 bodov. Na záver študenti vypracujú prezentáciu, za ktorú bude možné dostať 40 bodov, minimálny počet bodov je 20. Pre získanie skúšky je potrebných CELKOVO min. 40 bodov – max 64 bodov (hodnotí sa rozsah, celková úroveň práce, štrukturalizácia obsahu, čo najširší analytický prehľad a vlastné hodnotiace myšlienky) HODNOTENIE skúšky: A B C D E FX Min. potrebných bodov: 60-64b 55-59b. 50-54b. 45-49b 40-44b. 39b. a menej"
+    },
+    "ciel_predmetu": "Cieľom predmetu je oboznámiť sa s konceptom riadenia reputácie ako kľúčového marketingového nástroja, navnímať teoretické poznatky a praktické spôsoby riadenia reputácie firmy, projektu alebo organizácie. Formou praktických cvičení a prípadových štúdií, ako aj samostatnej práce, sa študent naučí prístupu k riadeniu reputácie, smerom k rôznym cieľovým skupinám a médiám."
+  },
+  {
+    "kod": "SATSYS_I",
+    "nazov": "Satelitné systémy",
+    "garantuje": "doc. Ing. Peter Trúchly, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Podmienkou pre absolvovanie predmetu je splnenie požiadaviek na pripustenie ku skúške a absolvovanie záverečného testu. Pre úspešné pripustenie ku skúške študenti musia – vypracovať semestrálny projekt, ktorý odovzdajú v písomnej forme a odprezentujú, – absolvovať písomnú previerku (ak študent nezíska aspoň 10 bodov píše druhú previerku za max 20 bodov), – odovzdať referáty z praktických cvičení – a získať minimálne 20 bodov. Skúška je realizovaná písomnou formou. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Kritéria hodnotenia: – písomná previerka – 24%, – semestrálny projekt – 16%, – skúška (záverečný test) – 60%. Test (24 bodov) obsahuje 5 výpočtových príkladov bodovaných od 1 do 8 bodov. Každý príklad je hodnotený na základe teoretických vedomostí (znalosť potrebných vzťahov), výpočtu (postupu) a správneho výsledku. Semestrálny projekt predstavuje 16 bodov z celkového hodnotenia a skladá sa z: • prezentácie projektu (5 bodov), hodnotí sa obsah prezentácie (3 body), formálneho vzhľadu prezentácie (1 bod) a podania a dĺžky prezentácie (1 bod) • dokumentu projektu (11 bodov), hodnotí sa odborný obsah spracovania teoretickej témy (5 bodov), správnosť návrhu systému (3 bodov), pochopenie problému a kreativita (1 bod), rozsah a formálna stránka dokumentu (2 body) a čas odovzdania (oneskorenie – záporné body) Na skúške je možné získať 60 bodov. Skúška obsahuje spravidla 10 otázok s hodnotením 3 až 10 bodov. 2 až 3 otázky sú výpočtového charakteru, ostatné sú teoretického charakteru. Hodnotenie výpočtových otázok je rovnaké ako pri teste. Hodnotenie teoretických otázok je riadené úrovňou napísaných faktov a objasnenia problému/otázky."
+    },
+    "ciel_predmetu": "Detailne oboznámiť poslucháčov s technológiami využívanými v súčasných fixných aj mobilných satelitných systémoch. Analyzuje sa geometria satelitných konštelácií, modulačné techniky, rôzne typy navrhnutých a používaných prístupových metód a tiež výkonnosť sieťových a transportných protokolov v satelitných systémoch. Uvedú sa charakteristiky aktívnych satelitných systémov od vysielacích (broadcastových), cez komunikačné až po navigačné systémy."
+  },
+  {
+    "kod": "SOA_D",
+    "nazov": "Seminár z odbornej angličtiny",
+    "garantuje": "Mgr. Barbara Drnajová",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Samostatná práca",
+      "zaverecne": "Test"
+    },
+    "ciel_predmetu": "Rozvíjať komunikatívnu kompetenciu študentov vzhľadom k ich profesijným potrebám. Po ukončení predmetu by študenti mali byť schopní: plynule rozprávať o svojej špecializácii, diskutovať o odborných problémoch, vyjadriť svoj názor správne a vhodne vzhľadom k danej situácii, používať rôzne techniky čítania odbornej literatúry, ovládať základy písania pre vedecké účely."
+  },
+  {
+    "kod": "SB_I",
+    "nazov": "Sieťová bezpečnosť",
+    "garantuje": "doc. Ing. Pavol Helebrandt, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Študent musí v rámci cvičení vypracovať a odovzdať zadané úlohy a úlohy musia byť cvičiacim prevzaté. Za vyriešenie úloh počas semestra môže získať max. 30 bodov. V rámci cvičení musí študent absolvovať jeden teoretický test za max. 10 bodov a jeden praktický test za max. 10 bodov. Na úspešné absolvovanie cvičení a pripustenie ku skúške musí študent získať minimálne 15 bodov (z 30) z priebežných úloh a minimálne 10 bodov (z 20) z testov. Skúška je písomnou formou s hodnotením max. 50 bodov. Celkové hodnotenie je súčtom bodov získaných za cvičenia a za skúšku. Klasifikácia známkou je v zmysle platnej stupnice STU v Bratislave.",
+      "zaverecne": "Študent je priebežne hodnotený na cvičeniach za vyriešenie zadaných úloh (maximálne 30 bodov) a za vykonanie 2 priebežných testov (maximálne 10 bodov za každý). Skúška je vykonaná záverečným testom, na ktorom môže študent získať maximálne 50 bodov. Percentuálny podiel hodnotenia študenta: Úlohy na cvičeniach 30% Testy počas semestra 20% Skúška 50%"
+    },
+    "ciel_predmetu": "Cieľom predmetu je oboznámiť študentov s problematikou sieťovej bezpečnosti so zameraním sa na útoky a bezpečnostné mechanizmy na jednotlivých vrstvách protokolového zásobníka TCP/IP. Študent po absolvovaní predmetu nadobudne vedomosti z princípov sieťovej bezpečnosti ako aj praktické skúsenosti s vybranými technikami a nástrojmi na zabezpečovanie sieťovej infraštruktúry."
+  },
+  {
+    "kod": "SJ_I",
+    "nazov": "Softvérové jazyky",
+    "garantuje": "Ing. Juraj Vincúr, PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Podmienky na získanie kreditov – vypracovanie a odovzdanie všetkých požadovaných zadaní a projektov – získanie minimálne 25 bodov zo: o malé testy na cvičeniach (10%/bodov výslednej známky) o priemežný test (15%/bodov výslednej známky) o semestrálny projekt (20%/bodov výslednej známky) – skúška 55%/bodov Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Nenulový počet bodov študent môže získať len za časti projektu odovzdané najneskôr v stanovených termínoch požadovaným spôsobom. Študent, ktorý sa dopustí plagiátorstva v predmete v hocijakom rozsahu, bude hodnotený známkou FX.",
+      "zaverecne": "- malé testy na cvičeniach (10%/bodov výslednej známky) – priemežný test (15%/bodov výslednej známky) – semestrálny projekt (20%/bodov výslednej známky) – záverečná skúška 55%/bodov"
+    },
+    "ciel_predmetu": "Študent získa znalosti o funkciách a štruktúre prekladačov. Vie navrhnúť a implementovať lexikálny, syntaktický a sémantický analyzátor. Dokáže vytvoriť preklad do vnútorného jazyka a má znalosti o generátore cieľového kódu a spracovaní chýb."
+  },
+  {
+    "kod": "SSIIT_B",
+    "nazov": "Spoločenské súvislosti informatiky a informačných a komunikačných technológií",
+    "garantuje": "RNDr. Michal Winczer, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "dve eseje na spoločnú tému (500-1000 slov)",
+      "zaverecne": "esej na tému podľa vlastného výberu (1000-1500 slov)"
+    },
+    "ciel_predmetu": "Zamyslieť sa nad prínosom, potenciálnymi rizikami, ktoré prinášajú do každodenného života IKT"
+  },
+  {
+    "kod": "SMVIT_I",
+    "nazov": "Systémové myslenie v IT",
+    "garantuje": "Ing. Roman Kazička, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "1. Samostatná práca na semestrálnom projekte – odovzdanie projektu je nutnou podmienkou účasti na skúške: 70 % hodnotenia 2. Absolvovanie priebežného testu v 6. týždni semestra: 10 % hodnotenia 3. Záverečná obhajoba, prezentácia výsledkov projektu: 20 % hodnotenia",
+      "zaverecne": "1. Samostatná práca na semestrálnom projekte – odovzdanie projektu je nutnou podmienkou účasti na skúške: 70 % hodnotenia 2. Absolvovanie priebežného testu v 6. týždni semestra: 10 % hodnotenia 3. Záverečná obhajoba výsledkov projektu: 20 % hodnotenia"
+    },
+    "ciel_predmetu": "Študent získa vedomosti, potrebné pre chápanie systémov, ktorých súčasťou sú IT riešenia, na 3 základných úrovniach – na úrovni biznis procesov, na úrovni systémov a na technologickej úrovni. Študent vie použiť systematický prístup k riešeniu problémov a získa schopnosť uvažovať v celom životnom cykle riešenia z pohľadu biznisu aj technického zabezpečenia riešenia. Okrem toho študent získa základné znalosti o technológiách digitálnej výroby, ako vygenerovať počítačový kód a zmeniť ho na hmotné objekty. Študent okrem teoretických znalostí získa aj praktické zručnosti: ako používať nástroje digitálnej výroby FabLab pre rýchle prototypovanie (rapid prototyping), ako využívať CAD modelovacie softvéry, vinylový a laserový vyrezávač, 3D skenovanie a tlač, CNC frézu, ako vyzerá elektronická konštrukcia a výroba dosky s plošnými spojmi."
+  },
+  {
+    "kod": "SPAASM_B",
+    "nazov": "Systémové programovanie a asemblerý",
+    "garantuje": "prof. Ing. Pavel Čičák, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Cvičenia – vyriešenie, odovzdanie, prezentovanie riešenia zadaní 3 úloh – max 40% bodov (+ bonusové body) Skúška – písomná časť – max 60% bodov hodnotenia predmetu Výsledné hodnotenie študenta známkou je dané podľa stupnice v študijnom poriadku.",
+      "zaverecne": "Cvičenia – vyriešenie, odovzdanie, prezentovanie riešenia zadaní 3 úloh – max 40% bodov (+ bonusové body) Skúška – písomná časť – max 60% bodov hodnotenia predmetu Výsledné hodnotenie študenta známkou je dané podľa stupnice v študijnom poriadku."
+    },
+    "ciel_predmetu": "Študent získa vedomosti z jazykov symbolických inštrukcií. Vie zapísať údaje a inštrukcie v strojovo reprezentovateľnom tvare, získa vedomosti o príprave programu na vykonanie. Vie naprogramovať spolupracujúce procesy v jazyku symbolických inštrukcií, získa vedomosti o správe údajov a súborov. Vie naprogramovať systémové služby a operácie, dokáže riešiť úlohy s využitím systémových služieb, naprogramovať vstup a výstup údajov."
+  },
+  {
+    "kod": "SMVE_I",
+    "nazov": "Štatistické metódy vyhodnocovania experimentov",
+    "garantuje": "doc. RNDr. Jana Kalická, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Predmet je ukončený skúškou. Študent v rámci cvičení absolvuje jeden test Priebežné hodnotenie: semestrálny test (30%) Záverečné hodnotenie: záverečný test (70%)",
+      "zaverecne": "Predmet je ukončený skúškou. Študent v rámci cvičení absolvuje test. Priebežné hodnotenie: priebežný test (30%) Záverečné hodnotenie: záverečný test (70%)"
+    },
+    "ciel_predmetu": "Študent získa základy modernej pravdepodobnosti a štatistiky. Pochopí súvislosť medzi teóriou pravdepodobnosti a štatistikou. Naučí sa rozumieť základným pojmom matematickej štatistiky a používať jej metódy. Získa prehľad o jedno-a viac-rozmerných základných pravdepodobnostných rozdeleniach, rôznych postupoch pri konštrukcii odhadov a testovaní hypotéz. Po absolvovaní predmetu bude vedieť analyzovať a spracovať súbory reálnych štatistických dát z technickej praxe."
+  },
+  {
+    "kod": "TK_L",
+    "nazov": "Telesná kultúra",
+    "garantuje": "Mgr. Martin Mokošák, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": null,
+      "zaverecne": "zápočet"
+    },
+    "ciel_predmetu": "Dosiahnutie optimálneho pohybového výkonu, pochopenie významu celoživotnej pohybovej aktivity, ako jedného z kľúčových faktorov zdravia, vzdelania a pracovnej výkonnosti."
+  },
+  {
+    "kod": "TK_Z",
+    "nazov": "Telesná kultúra",
+    "garantuje": "Mgr. Martin Mokošák, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": null,
+      "zaverecne": "zápočet"
+    },
+    "ciel_predmetu": "Dosiahnutie optimálneho pohybového výkonu, pochopenie významu celoživotnej pohybovej aktivity, ako jedného z kľúčových faktorov zdravia, vzdelania a pracovnej výkonnosti."
+  },
+  {
+    "kod": "TPIV_GEN_D",
+    "nazov": "Teoretické princípy informatických vied – Generický predmet",
+    "garantuje": "doc. Mgr. Michal Kováč, MSc., PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Je daný sylabom konkrétneho odborného predmetu študovaného na zahraničnej univerzite alebo inej univerzite na Slovensku alebo inej fakulte STU.",
+      "zaverecne": "Je daný sylabom konkrétneho odborného predmetu študovaného na zahraničnej univerzite alebo inej univerzite na Slovensku alebo inej fakulte STU."
+    },
+    "ciel_predmetu": "Cieľom je získanie ďaších znalostí a zručností rozširujúcich poznatky študovaného odboru."
+  },
+  {
+    "kod": "TPIV_OVI_D",
+    "nazov": "Teoretické princípy informatických vied – Optimalizácia výpočtov v informatike",
+    "garantuje": "doc. Mgr. Monika Kováčová, PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na seminároch je povinná. Doktorand musí prejaviť adekvátnu seminárnu činnosť a realizovať projekt podľa zadania s dodržaním stanovených termínov. V opačnom prípade, doktorand bude hodnotený stupňom neprospel. Doktorand, ktorý sa dopustí plagiátorstva v projekte v hocijakom rozsahu, bude hodnotený stupňom neprospel.",
+      "zaverecne": "Hodnotenie je plne založené na seminárnej činnosti a realizácii projektu. V rámci seminárnej činnosti doktorand prezentuje zámer projektu a zúčastňuje sa diskusie pri prezentáciách ostatných doktorandov. V rámci realizácie projektu doktorand vypracuje iniciálnu avšak ucelenú verziu vedeckého článku, v ktorom uplatní štatistické metódy vhodné pre tému doktorandského štúdia, ktorej sa venuje."
+    },
+    "ciel_predmetu": "Doktorand získa vedomosti z numerických a optimalizačných metód, ktoré sú nevyhnutné pre pochopenie a použitie metód umelej inteligencie v oblasti big data. Prehĺbi si vedomosti z techník riešenia veľkých sústav rovníc, lineárnej/nelineárnej optimalizácie a gradientných techník pre hľadanie maxima pri modeloch pracujúcich s veľkými dátami. Naučí sa, aké rôzne problémy sa spájajú s riešením veľkých sústav rovníc, ako im predchádzať a ako ich riešiť (diferenciálna diagnostika problému a výber správnej metódy, hodnotenie stability algoritmu a pod.). Získa praktické skúsenosti v oblasti využitia optimalizačných techník riešením konkrétnych modelových situácií pomocou softvérových jazykov akými sú napr. Python, Mathematica alebo R. Naučí sa princípy gradientných metód vhodných pre optimalizáciu v neurónových sieťach. V definovaných oblastiach sa zoznámi s modernými princípmi prípravy výsledných správ a komunikácie výsledkov."
+  },
+  {
+    "kod": "TPIV_SVE_D",
+    "nazov": "Teoretické princípy informatických vied – Štatistické metódy vyhodnocovania experimentov",
+    "garantuje": "doc. RNDr. Jana Kalická, PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "aktívna účasť na seminári 1/3",
+      "zaverecne": "výsledný písomný test 2/3"
+    },
+    "ciel_predmetu": "Študent získa základy modernej pravdepodobnosti a štatistiky. Pochopí súvislosť medzi teóriou pravdepodobnosti a štatistikou. Naučí sa rozumieť základným pojmom matematickej štatistiky a používať jej metódy. Získa prehľad o jedno-a viac-rozmerných základných pravdepodobnostných rozdeleniach, rôznych postupoch pri konštrukcii odhadov a testovaní hypotéz. Po absolvovaní predmetu bude vedieť analyzovať a spracovať súbory reálnych štatistických dát z technickej praxe."
+  },
+  {
+    "kod": "TPIV_SUI_D",
+    "nazov": "Teoretické princípy informatických vied – Vyššia štatistika pre umelú inteligenciu",
+    "garantuje": "doc. Mgr. Gabriela Czanner, PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Podmienky absolvovania predmetu: Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na seminároch je povinná. Doktorand musí prejaviť adekvátnu seminárnu činnosť a realizovať projekt podľa zadania s dodržaním stanovených termínov. V opačnom prípade, doktorand bude hodnotený stupňom neprospel. Doktorand, ktorý sa dopustí plagiátorstva v projekte v hocijakom rozsahu, bude hodnotený stupňom neprospel. Metódy a kritériá hodnotenia: Hodnotenie je plne založené na seminárnej činnosti a realizácii projektu. V rámci seminárnej činnosti doktorand prezentuje zámer projektu a zúčastňuje sa diskusie pri prezentáciách ostatných doktorandov. V rámci realizácie projektu doktorand vypracuje iniciálnu avšak ucelenú verziu vedeckého článku, v ktorom uplatní štatistické metódy vhodné pre tému doktorandského štúdia, ktorej sa venuje.",
+      "zaverecne": "Hodnotenie je plne založené na seminárnej činnosti a realizácii projektu. V rámci seminárnej činnosti doktorand prezentuje zámer projektu a zúčastňuje sa diskusie pri prezentáciách ostatných doktorandov. V rámci realizácie projektu doktorand vypracuje iniciálnu avšak ucelenú verziu vedeckého článku, v ktorom uplatní štatistické metódy vhodné pre tému doktorandského štúdia, ktorej sa venuje."
+    },
+    "ciel_predmetu": "Cieľ predmetu: Doktorand získa vedomosti z princípov štatistického učenia ktoré sú nevyhnutné pre pochopenie a použitie metód umelej inteligencie. Prehĺbi si vedomosti z lineárnej regresie a logistickej regresie Pri modeloch pracujúcich s veľkými dátami. Naučí sa aké rôzne problémy sa spájajú s veľkými dátovými množinami, ako im predchádzať a ako ich riešiť (chyby v zbere dát a chyby v meraní). Získa praktické skúsenosti v oblasti navrhovania štúdií, v spracovaní súborov reálnych dát a v moderných princípoch prípravy výsledných správ a komunikácie výsledkov. Stručná osnova predmetu: Stručná osnova predmetu: Princípy štatistického učenia, pravdepodobnosti a teórie informácie pre umelú inteligenciu Pokročilé problémy lineárnej a logistickej regresie: penalizácia a lasso, crossvalidácia a bootstrap pre umelú inteligenciu Diagnostické a inferenčné štúdie: ako ich navrhnúť, analyzovať, reportovať a komunikovať výsledky Druhy biasu: ako ho rozpoznať a ako ho minimalizovať Problém chýbajúcich dát a chýb v meraní a metódy ako s nimi pracovať Podmieňujúce predmety: žiadne"
+  },
+  {
+    "kod": "TZIV_B",
+    "nazov": "Teoretické základy informatických vied",
+    "garantuje": "doc. Mgr. Michal Kováč, MSc., PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Priebežné hodnotenie počas semestra: 50% z celkového hodnotenia. Skladá sa z: – Absolvovanie 3 priebežných písomiek z príkladov a teórie – 40 % z celkového hodnotenia – Povinné odovzdanie a odprezentovanie 2 praktických zadaní TS a RAM – 10% z celkového hodnotenia Na pripustenie ku skúške je potrebné získať aspoň 50% z priebežného hodnotenia a zároveň aspoň 35% z celkového hodnotenia priebežných písomiek Skúška: 50% z celkového hodnotenia. Na úspešné absolvovanie skúšky je potrebné získať aspoň 40% z hodnotenia skúšky. Celkové hodnotenie tvorí súčet bodov z priebežného hodnotenia a záverečnej skúšky. Výsledná známka je daná aktuálnym študijným poriadkom. Kredity sa neudelia študentovi, ktorý celkovo získa menej ako 56 bodov. Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent musí vypracovať všetky časti projektu podľa zadania a odovzdať ich v priebehu obdobia výučby. V opačnom prípade, študent bude hodnotený známkou FX. Nenulový počet bodov študent môže získať len za časti projektu odovzdané najneskôr v stanovených termínoch požadovaným spôsobom. Študent, ktorý sa dopustí plagiátorstva v predmete v hocijakom rozsahu, bude hodnotený známkou FX.",
+      "zaverecne": "Priebežné hodnotenie počas semestra: 50% z celkového hodnotenia. Skladá sa z: – Absolvovanie 3 priebežných písomiek z príkladov a teórie – 40 % z celkového hodnotenia – Povinné odovzdanie a odprezentovanie 2 praktických zadaní TS a RAM – 10% z celkového hodnotenia Na pripustenie ku skúške je potrebné získať aspoň 50% z priebežného hodnotenia a zároveň aspoň 35% z celkového hodnotenia priebežných písomiek Skúška: 50% z celkového hodnotenia. Na úspešné absolvovanie skúšky je potrebné získať aspoň 40% z hodnotenia skúšky. Celkové hodnotenie tvorí súčet bodov z priebežného hodnotenia a záverečnej skúšky. Výsledná známka je daná aktuálnym študijným poriadkom. Kredity sa neudelia študentovi, ktorý celkovo získa menej ako 56 bodov. Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent musí vypracovať všetky časti projektu podľa zadania a odovzdať ich v priebehu obdobia výučby. V opačnom prípade, študent bude hodnotený známkou FX. Nenulový počet bodov študent môže získať len za časti projektu odovzdané najneskôr v stanovených termínoch požadovaným spôsobom. Študent, ktorý sa dopustí plagiátorstva v predmete v hocijakom rozsahu, bude hodnotený známkou FX."
+    },
+    "ciel_predmetu": "Teória formálnych jazykov a automatov a jej aplikácie. Teória vyčisiteľnosti. Úvod do abstraktnej teórie zložitosti. Cieľom predmetu je získať znalosti o Chomského hierarchii jazykov a jej vzťahu k abstrakným výpočtovým modelom. Získať zručnosti v konštruovaní umelých gramatik, abstrakných automatov, Turingových a počítadlových strojov."
+  },
+  {
+    "kod": "TMAI_D",
+    "nazov": "Teória a metodológia aplikovanej informatiky",
+    "garantuje": "prof. Ing. Pavel Čičák, PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Priebežné hodnotenie zoštudovaných materiálov na konzultáciách",
+      "zaverecne": "Semestrálna práca"
+    },
+    "ciel_predmetu": "Prehĺbiť znalosť aplikovanej informatiky na úroveň súčasného stavu moderného výskumu. Byt’ schopný použiť princípy vedeckej práce a z viacerých hľadísk využiť príležitosti ponúkané informačnými technológiami. Konkrétny obsah predmetu je upresnený individuálne z oblasti teórie a metodológie aplikovanej informatiky v závislosti na študovanom odbore."
+  },
+  {
+    "kod": "TMAI6_D",
+    "nazov": "Teória a metodológia aplikovanej informatiky",
+    "garantuje": "doc. Dr. Ing. Michal Ries",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Priebežné hodnotenie zoštudovaných a spracovaných materiálov na konzultáciách",
+      "zaverecne": "Hodnotí sa aktivita študenta, príprava a spracovanie projektu a kvalita prezentácie v rámci výskumných skupím."
+    },
+    "ciel_predmetu": "Študent si prehĺbi znalosť aplikovanej informatiky na úroveň súčasného stavu moderného výskumu. Je schopný použiť princípy vedeckej práce a z viacerých hľadísk využiť príležitosti ponúkané informačnými technológiami."
+  },
+  {
+    "kod": "TSOFT_I",
+    "nazov": "Testovanie softvéru",
+    "garantuje": "Ing. Marek Majerník",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Hodnotenie predmetu je rozdelené na 3 časti: • Testy – 40 bodov • Zadania – 20 bodov • Skúška – 40 bodov Hodnotenie práce na cvičeniach formou testu – najviac 40 bodov, minimálne 20 bodov. Hodnotenie sa bude robiť na nasledovných cvičeniach, každé za 8 bodov (minimálne 4 body). Rozdelenie testov: • 3. cvičenie – Požiadavky – test z požiadaviek-TEST1 • 5. cvičenie – Techniky návrhu testov – test s príkladmi – TEST2 • 7. cvičenie – Test manažment (vrátane – ISO 29119 + sylaby CTAL -TM/CTFL) – Test z prednášok o test manažment – TEST3 • 8. cvičenie – Nástroje na testovanie a automatizáciu – vytvorenie skriptu v Seléniu a úspešné spustenie skriptu – TEST4 • 11. cvičenie – Testovanie kritických systémov – PROJEKT 3 (namiesto TEST5) – odovzdanie 2 týždne po zadaní. Rozdelenie zadaní (povinné): PROJEKT1 bude oznámený/upresnený na 7. prednáške, bude ohodnotený 10 bodmi, ktoré sa započítajú do celkového hodnotenia predmetu. Termín odovzdania projektu sú 3 týždne od zadania. PROJEKT 2 – vytvorenie scriptov (.jmx) pre výkon záťažového testu pomocou nástroja JMeter v písomnej forme za 10 bodov. Zadanie bude upresnené na 9. prednáške/cvičení. Odovzdanie projektu bude 3 týždne po zadaní. V prípade, že budete chýbať na uvedených cvičeniach, kontaktujte qmajernik@stuba.sk a dohodnite si náhradné cvičenia/testy. Záverečná skúška v písomnej forme za najviac 40 bodov, minimálne 25 bodov. Súčet môže dosiahnuť najviac 40+20+40=100 bodov a z toho sa určuje konečná známka podľa klasifikačnej stupnice v platnom študijnom poriadku.",
+      "zaverecne": "Hodnotenie práce na cvičeniach najviac 40 bodov, minimálne 20 bodov. Záverečná skúška v písomnej forme za najviac 40 bodov, minimálne 25 bodov. Projekty v písomnej forme za najviac 20 bodov (bez minima). Súčet môže dosiahnuť najviac 40+20+40=100 bodov a z toho sa určuje konečná známka podľa klasifikačnej stupnice v platnom študijnom poriadku."
+    },
+    "ciel_predmetu": "Cieľom tohto vyučovacieho predmetu je získať teoretické a praktické znalosti z oblasti testovania softvéru. Po absolvovaní predmetu bude študent rozumieť súvislosti medzi požiadavkami na softvér a testovaním softvéru. Bude schopný získavať, analyzovať a kategorizovať požiadavky na softvér a vyhodnocovať ich plnenie počas vývoja softvéru. Študent bude schopný navrhnúť plán testovania softvéru, spravovať testy a vyhodnocovať ich výsledky."
+  },
+  {
+    "kod": "TP1_I",
+    "nazov": "Tímový projekt I",
+    "garantuje": "doc. Dr. Ing. Michal Ries",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "vyhodnotenie ponuky, špecifikácia, návrh a prototyp, výsledný produkt",
+      "zaverecne": "Spôsob hodnotenia a ukončenia štúdia predmetu: klasifikovaný zápočet Záverečné hodnotenie: obhajoba projektu"
+    },
+    "ciel_predmetu": "Príprava študentov pre tímovú prácu na projektoch väčšieho rozsahu. Vedieť pracovať v tíme, preukázať schopnosti spolupracovať, určiť a rozdeliť si úlohy, vytvoriť produkt (jeho časť) zrozumiteľnú a modifikovateľnú pre ostatných. Preukázaním týchto schopností je vytvorenie integrovaného produktu – výsledku riešenia projektu, ktorý spĺňa požiadavky zadania."
+  },
+  {
+    "kod": "TP2_I",
+    "nazov": "Tímový projekt II",
+    "garantuje": "doc. Dr. Ing. Michal Ries",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "návrh a prototyp, výsledný produkt",
+      "zaverecne": "Spôsob hodnotenia a ukončenia štúdia predmetu: klasifikovaný zápočet Záverečné hodnotenie: obhajoba projektu"
+    },
+    "ciel_predmetu": "Príprava študentov pre tímovú prácu na projektoch väčšieho rozsahu. Vedieť pracovať v tíme, preukázať schopnosti dorozumieť sa, určiť a rozdeliť si úlohy, vytvoriť produkt (jeho časť) zrozumiteľnú a modifikovateľnú pre ostatných. Preukázaním týchto schopností je vytvorenie integrovaného produktu – výsledku riešenia projektu, ktorý spĺňa požiadavky zadania."
+  },
+  {
+    "kod": "TEAP_B",
+    "nazov": "Tvorba efektívnych algoritmov a programov",
+    "garantuje": "prof. RNDr. Rastislav Královič, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "V priebehu semestra bude test za 20 bodov, a študenti priebežne riešia programátorské zadania celkovo za 30 bodov. Záverečná skúška 50 bodov. Predmet úspešne absolvuje ten, kto získa celkovo (zadania, test, skúška) aspoň 56 bodov (štandard).",
+      "zaverecne": "Priebežné hodnotenie 50% (20% test, 30% cvičenia), záverečná skúška (50%)."
+    },
+    "ciel_predmetu": "Zoznámiť so základnými technikami tvorby efektívnych algoritmov a s pokročilejšími dátovými štruktúrami. Snažíme sa zdôrazniť aj programátorskú stránku realizácie algoritmov."
+  },
+  {
+    "kod": "UI_B",
+    "nazov": "Umelá inteligencia",
+    "garantuje": "doc. Ing. Lukáš Kohútka, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent musí vypracovať všetky zadania a odovzdať ich do stanovených termínov. V opačnom prípade, študent bude hodnotený známkou FX. Podmienky na pripustenie ku skúške: Prvou nutnou podmienkou je vypracovanie a odovzdanie všetkých požadovaných zadaní do stanovených termínov, s tým že je získaný aspoň minimálny počet bodov za každé zadanie: – 1. zadanie – 4. týždeň – aspoň 6 b. z 15 – 2. zadanie – 8. týždeň – aspoň 6 b. z 15 – 3. zadanie – 12. týždeň – aspoň 8 b. z 20 Druhou nutnou podmienkou je nadobudnutie celkovo aspoň 28 bodov z celkového súčtu za zadania (50 bodov). Treťou nutnou podmienkou je nemať žiadne neospravedlnené absencie z cvičení a prednášok. Podmienky na absolvovanie predmetu: Získanie dostatočného počtu bodov (podľa študijného poriadku), ktorými sa hodnotí: zadania (max. 50 bodov) záverečná skúška (max. 50 bodov) Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Vypracovanie zadaní – 50% z celkového hodnotenia predmetu Skúška – 50% z celkového hodnotenia predmetu"
+    },
+    "ciel_predmetu": "Získať vedomosti z princípov umelej inteligencie. Pochopiť princípy symbolickej aj subsymbolickej umelej inteligencie v širšom kontexte informatických vied. Vedieť opísať postupy, metódy, štruktúry riešenia problémov, založené na výpočtových procesoch opierajúcich sa o znalosti. Získať praktické skúsenosti v oblasti vytvárania inteligentných agentov."
+  },
+  {
+    "kod": "BIOINF_B",
+    "nazov": "Úvod do bioinformatiky",
+    "garantuje": "doc. Mgr. Monika Kováčová, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach je povinná. Študent sa musí zúčastniť a vypracovať všetky parciálne zadania hodnotené v rámci predmetu podľa zadania a odovzdať ich v priebehu obdobia výučby. V opačnom prípade študent bude hodnotený známkou FX. Ak študent nezíska aspoň 50% z maximálneho počtu bodov za obdobie výučby, bude hodnotený známkou FX. Študent, ktorý sa dopustí plagiátorstva v predmete v hocijakom rozsahu, bude hodnotený známkou FX.",
+      "zaverecne": "Celková známka z predmetu sa skladá z priebežných písomných testov vypracovaných počas semestra a hodnotenia vypracovaného projektu implementácie biologického modelu, spolu max. 60 bodov a hodnotenia písomnej skúšky, max. 40 bodov. Výsledná známka sa určí podľa pravidiel daných študijným poriadkom STU. Z celkového hodnotenia je nutné dosiahnuť aspoň 56% bodov."
+    },
+    "ciel_predmetu": "Cieľom tohto predmetu je poskytnúť prehľad kľúčových pojmov v bioinformatike a genomike. Kurz sa bude zaoberať bioinformatickými algoritmami a technologickým vývojom, ktorý umožnil rozvoj genomiky. Kurz bude zahŕňať algoritmické techniky strojového učenia na analýzu genomických dát a kritické diskusie o genomických štúdiách v rôznych oblastiach biológie vrátane základnej bunkovej biológie, evolúcie, populačnej genetiky a ľudských chorôb. Kurz je zameraný najmä na sekvenčnú bioinformatiku vrátane zvládnutia algoritmických prístupov ku riešeniu týchto problémov. Po absolvovaní kurzu by mal študent vedieť používať metódy sekvenčnej bioinformatiky, ako je zarovnávanie sekvencií, fylogenetická analýza a rozpoznávanie vzorov, poznať a používať metódy štrukturálnej bioinformatiky, ako je klasifikácia proteínových štruktúr, predpovedanie štruktúry, simulácie a návrh liečiv na základe štruktúry, kriticky analyzovať a zhromažďovať výsledky bioinformatických analýz, riešiť dané biologické problémy pomocou vhodných bioinformatických metód a databáz, aktívne využívať algoritmické prístupy na riešeniu týchto problémov, používať Linux na základnej úrovni vrátane čítania a písania skriptov."
+  },
+  {
+    "kod": "VPT_I",
+    "nazov": "Vedenie ľudí v projektových tímoch",
+    "garantuje": "doc. Ing. Lukáš Šoltés, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "1. aktivita na seminároch – riešenie modelových situácií 2. príprava a realizácia prezentácie na určenú tému 3. písomný test 4. vypracovanie personálneho projektu",
+      "zaverecne": "záverečný test 20% projekt 30 % reflexia 20% prezentácia 30%"
+    },
+    "ciel_predmetu": "Získať poznatky z oblasti vedenia ľudí v projektových tímoch. Porozumieť procesom prebiehajúcim v tímových projektoch a ich dynamike. Osvojiť si základné zručnosti vedenia ľudí – komunikačné, interakčné, riešenia konfliktov a vyjednávania. Preukázať schopnosti efektívnej prezentácie a facilitácie tímoveho procesu."
+  },
+  {
+    "kod": "VD_I",
+    "nazov": "Vizualizácia dát",
+    "garantuje": "prof. Ing. Vanda Benešová, PhD.",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "V priebehu semestra bude jeden priebežný test za 10b a vypracováva sa projekt za 60b. Záverečná písomná skúška je za 30b, ktorej sa môže zúčastniť študent len ak získa aspoň 35b z projektu a získa aspoň 3b z priebežného testu. Študent musí získať aspoň 3b z priebežného testu a aspoň 10b zo záverečnej písomnej skúšky. Na získanie hodnotenia A je potrebné získať najmenej 92 bodov, na získanie hodnotenia B najmenej 83 bodov, na hodnotenie C najmenej 74 bodov, na hodnotenie D najmenej 65 bodov a na hodnotenie E najmenej 56 bodov.",
+      "zaverecne": "priebežné hodnotenie: semestrálny projekt (60%), priebežný test (10%) záverečné hodnotenie: záverečná písomná skúška (30%)"
+    },
+    "ciel_predmetu": "Cieľom predmetu je oboznámiť poslucháčov so základnými a pokročilými metódami vizualizácie informácií a vedeckej vizualizácie, ktoré sú základom pre vizuálnu analýzu. Poslucháč sa naučí kľúčové metódy vizualizačného procesu, ktorý zahŕňa prípravu a spracovanie dát, vizuálne mapovanie a samotnú vizualizáciu, ktorá je užitočná pre lepšie porozumenie rozsiahlych abstraktných dát, vedeckých dát a procesov. Predmet poskytuje podrobný pohľad na vizuálne vnímanie, na vizualizované dáta a samotné vizualizačné, interakčné a skresľujúce techniky. Poslucháč sa oboznámi s procesom návrhu vizualizačných metód a vizualizačných systémov a spôsobmi ich vyhodnocovania."
+  },
+  {
+    "kod": "VNOS_I",
+    "nazov": "Vnorené systémy",
+    "garantuje": "Ing. Katarína Jelemenská, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Študent musí vypracovať semestrálny projekt, odovzdať dokumentáciu a absolvovať obhajobu projektu – 40 % z celkového hodnotenia predmetu. Priebežný test – 20 % z celkového hodnotenia predmetu. Podmienkou účasti na skúške je odovzdanie a obhajoba semestrálneho projektu a získanie minimálne 56 % maximálneho bodového hodnotenia projektu aj priebežného testu. Písomná skúška tvorí 40 % celkového hodnotenia predmetu. Na úspešné ukončenie predmetu je potrebné získať minimálne 56 % z maximálneho bodového hodnotenia skúšky.",
+      "zaverecne": "Vypracovanie a obhajoba semestrálneho projektu – 40 % z celkového hodnotenia predmetu (max. 20 b) Priebežný test – 20 % z celkového hodnotenia predmetu (max. 10 b) Skúška – 40 % z celkového hodnotenia predmetu (max. 20 b)"
+    },
+    "ciel_predmetu": "Študent získa vedomosti, potrebné pre návrh počítačových systémov, ktoré sú neoddeliteľnou súčasťou nimi riadených zariadení a vo všeobecnosti patria medzi systémy reálneho času. Študent dokáže rozdeliť vnorený systém na hardvérovú a softvérovú časť pre potreby súbežného návrhu (HW/SW Co-Design). Okrem štandardného návrhu dokáže navrhnúť vnorený systém odolný proti poruchám, ako aj systém so zvýšenou bezpečnosťou smerom dnu aj von. Študent získa praktické skúsenosti pri návrhu a realizácii vlastného vnoreného systému v rámci semestrálneho projektu."
+  },
+  {
+    "kod": "VYBER_TK",
+    "nazov": "Výberová telesná kultúra",
+    "garantuje": "Mgr. Pavel Lackovič, PhD.",
+    "semester": "ZS, LS",
+    "hodnotenie": {
+      "priebezne": "účasť na cvičeniach",
+      "zaverecne": "zápočet"
+    },
+    "ciel_predmetu": "Dosiahnutie optimálneho športového výkonu, reprezentácia fakulty."
+  },
+  {
+    "kod": "VYBSEM_B",
+    "nazov": "Výberový seminár",
+    "garantuje": "doc. Dr. Ing. Michal Ries",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Pre seminár platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. K tomu študent musí byť pripravený na konzultácie, prezentovať priebežné svoje výsledky. Súčasne musí vypracovať všetky časti projektu podľa zadania, ktoré si spoločne definoval s cvičiacim a cvičiací ho schválil. Zadanie musí byť odovzdané v priebehu obdobia výučby.",
+      "zaverecne": "obhajoba projektu a dokumentácia k projektu"
+    },
+    "ciel_predmetu": "Rozvinúť znalosti, schopnosti a zručnosti výnimočne talentovaných študentov individuálnym prístupom v rámci riešeného zadania. Študenti nadobudnú znalosti o metódach výskumnej práce a získajú vedomosti o práci s informačnými zdrojmi a dátovými setmi."
+  },
+  {
+    "kod": "VAKB_I",
+    "nazov": "Vybrané aspekty kybernetickej bezpečnosti",
+    "garantuje": "Ing. Peter Mesjar",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Študent/tka musí v rámci cvičení odovzdať všetky zadané úlohy a úlohy musia byť cvičiacim prevzaté. Za vyriešené úlohy môže získať 60 bodov, čo je 60% celkového hodnotenia predmetu. Na riešenie zadaných úloh je určený čas počas cvičení. Kredity sa neudelia študentovi, ktorý získal z cvičení menej ako 30 bodov, čo je menej ako 30% celkového hodnotenia predmetu. Skúška je vykonaná písomnou formou za 40 bodov, čo je 40% celkového hodnotenia predmetu. Hodnotenie študenta je súčet získaných bodov za cvičenie a za skúšku. Ak študent získa najmenej 92 bodov je hodnotený klasifikačným stupňom A, ak získa najmenej 83 bodov je hodnotený klasifikačným stupňom B, ak získa najmenej 74 bodov je hodnotený klasifikačným stupňom C, ak získa najmenej 65 bodov je hodnotený klasifikačným stupňom D, ak získa najmenej 56 bodov je hodnotený klasifikačným stupňom E, ak získa menej ako 56 bodov je hodnotený klasifikačným stupňom FX. Toto Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom.",
+      "zaverecne": "Praktické úlohy počas cvičení: max. 60% celkového hodnotenia Skúška písomnou formou: max. 40% celkového hodnotenia"
+    },
+    "ciel_predmetu": "Absolvovaním predmetu bude študent/tka ovládať pokročilé metódy a prostriedky zaistenia dôvernosti, integrity a dostupnosti informácií a počítačových systémov prostredníctvom nástrojov bezpečnostného monitoringu, vynucovania bezpečnostnej politiky a riešenia kybernetických bezpečnostných incidentov."
+  },
+  {
+    "kod": "VAPSY_I",
+    "nazov": "Vybrané aspekty psychológie",
+    "garantuje": "prof. Ing. Antonín Korauš, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Predmet je ukončený skúškou. Študent v rámci cvičení prezentuje projekty, seminárne práce s kritickou analýzou odborných textov.",
+      "zaverecne": "Predmet je ukončený skúškou. Študent v rámci cvičení prezentuje projekty, seminárne práce s kritickou analýzou odborných textov."
+    },
+    "ciel_predmetu": "Študent získa základné poznatky z oblasti psychológie; hlbšie poznatky o výskumných metódach ako aj základných metodologických otázkach. Cieľom kurzu je priblížiť jadrové témy a efektívne možnosti výskumu v oblasti psychológie s dôrazom na ich interdisciplinárny potenciál. Súčasťou výučby sú aj cvičenia s využitím vybraných výskumných postupov a metód psychologického výskumu, ktoré majú aplikačné využitie aj v oblasti informatiky, resp. správania v digitálnom priestore a príbuzných aplikáciách."
+  },
+  {
+    "kod": "VINF_I",
+    "nazov": "Vyhľadávanie informácií",
+    "garantuje": "doc. Mgr. Michal Kováč, MSc., PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Aktívna účasť na konzultáciách (predpokladá sa príprava študenta a prezentovanie progresu) – Zadanie 1 – minimálne 3 konzultácie – Zadanie 2 – minimálne 3 konzultácie Vypracovanie a odovzdanie všetkých zadaní s minimálnou úrovňou kvality v stanovených termínoch + osobne na konzultácii. Získanie aspoň 25 bodov (z možných 50) za zadania v priebehu semestra (Z1 20b, Z2 30b) Získanie aspoň 56 bodov z celkového hodnotenia (zadania max 50 + 10 bonus, skúška 50) Skúška bude v písomnej podobe",
+      "zaverecne": "- Semestrálny projekt – 50% z celkového hodnotenia predmetu – Záverečná skúška – 50% z celkového hodnotenia predmetu"
+    },
+    "ciel_predmetu": "Študenti sa zoznámia so základnými pojmami z oblasti vyhľadávania, získavania a extrakcie informácii (information retrieval) so zameraním na Web. Dozvedia sa aké sú základné modely pre vyhľadávanie a získavanie informácií, ako sa vyhodnocuje ich úspešnosť, aké sú techniky indexovania a vyhľadávania ako aj spracovania textu pomocou textových operácií. Študenti sa zoznámia so základnými technikami dolovania v dátach a strojového učenia (s dôrazom na ich aplikáciu v IR). Osvoja si princípy práce s veľkými dátami a rôznymi systémami na paralelné a distribuované spracovanie dát. Po absolvovaní predmetu by študenti mali rozumieť princípom vyhľadávania informácií a mali by byť schopní navrhnúť a vytvoriť systémy na získavania a sprístupňovania informácií na Webe."
+  },
+  {
+    "kod": "VISS_I",
+    "nazov": "Výskum inteligentných softvérových systémov",
+    "garantuje": "doc. Ing. Ján Lang, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Pre predmet platia univerzitné a fakultné podmienky absolvovania a hodnotenia predmetov. Účasť na prednáškach a cvičeniach (seminároch) je povinná. Študent musí získať tému diplomovej práce a vypracovať výskumný zámer a zadanie diplomovej práce na akceptovateľnej úrovni. V opačnom prípade, študent bude hodnotený známkou FX. Študent, ktorý sa dopustí plagiátorstva v projekte v hocijakom rozsahu, bude hodnotený známkou FX.",
+      "zaverecne": "Študent musí získať tému diplomovej práce a vypracovať výskumný zámer a zadanie diplomovej práce na akceptovateľnej úrovni."
+    },
+    "ciel_predmetu": "Cieľom predmetu je poskytnúť študentom príležitosť iniciovať výskum v oblasti softvérových systémov, ktorý vyústi do diplomovej práce. Súčasťou predmetu je získanie témy diplomovej práce a vypracovanie výskumného zámeru a zadania diplomovej práce."
+  },
+  {
+    "kod": "VIB_I",
+    "nazov": "Výskum v informačnej bezpečnosti",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Prezentácia témy, cieľov a plánovaných výstupov diplomového projektu. Písomný dokument z analýzy vybranej témy. Odovzdanie finálneho podpísaného dokumentu znenia zadania diplomovej práce.",
+      "zaverecne": "Prezentácia témy, cieľov a plánovaných výstupov diplomového projektu. Písomný dokument z analýzy vybranej témy. Odovzdanie finálneho podpísaného dokumentu znenia zadania diplomovej práce."
+    },
+    "ciel_predmetu": "Cieľom predmetu je získať prehľad a znalosti z výskumných oblastí informačnej bezpečnosti, pripraviť výskumné projekty s prezentáciou aj s vyhľadanými zdrojmi literatúry. Výstupom sú finálne zadania diplomových prác."
+  },
+  {
+    "kod": "VPP_IB",
+    "nazov": "Výskumná projektová práca",
+    "garantuje": "prof. Ing. Ivan Kotuliak, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Samostatná práca pod vedením supervisora a reportovanie.",
+      "zaverecne": "Posúdenie správy k projektu a výsledkov práce."
+    },
+    "ciel_predmetu": "Individuálnym prístupom rozvinúť vedomosti, schopnosti a zručnosti pre výnimočne talentovaných študentov s predpokladmi pre výskumnú prácu. Dôraz je kladený na orientáciu v otvorených vedeckých problémoch daného odboru a možnostiach ich riešenia s dôrazom na problémy riešené v rámci výskumných projektov na fakulte."
+  },
+  {
+    "kod": "VYSPRO_B",
+    "nazov": "Výskumný projekt",
+    "garantuje": "doc. Ing. Lukáš Kohútka, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Samostatná práca pod vedením vedúceho alebo člena výskumnej skupiny na fakulte, priebežné reportovanie výsledkov študenta. Študent musí vypracovať všetky časti projektu podľa zadania, ktoré si spoločne definoval s vedúcim a vedúci ho schválil. Výsledky projektu musia byť odovzdané v priebehu obdobia výučby.",
+      "zaverecne": "Spôsob hodnotenia a ukončenia štúdia predmetu: klasifikovaný zápočet. Záverečné hodnotenie: posúdenie odovzdaných výsledkov prace vrátene dokumentácie a posúdenie práce na projekte."
+    },
+    "ciel_predmetu": "Individuálnym prístupom rozvinúť vedomosti, schopnosti a zručnosti pre výnimočne talentovaných študentov s predpokladmi pre výskumnú prácu. Dôraz je kladený na orientáciu v otvorených vedeckých problémoch daného odboru v rámci vybranej výskumnej skupiny a možnostiach ich riešenia s dôrazom na problémy riešené v rámci výskumných skupín na fakulte."
+  },
+  {
+    "kod": "VAVA_B",
+    "nazov": "Vývoj aplikácií s viacvrstvovou architektúrou",
+    "garantuje": "RNDr. Mgr. Ing. Miroslav Reiter, MBA",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "70% formou samostatnej práce v podobe implementácie a jednoduchej dokumentácie prototypu postaveného na vybraných technológiách JAVA a DBMS.",
+      "zaverecne": "30% formou písomnej skúšky"
+    },
+    "ciel_predmetu": "- Získať prehľad o platforme Java (Java Standard Edition), jej architektúre, štruktúre a vlastnostiach. – Zdokonaliť sa vo vývoji programov pre platformu Java (Java Standard Edition). – Nadobudnúť zručnosti vo využívaní vybraných rozhraní a rozširujúcich knižníc platformy Java (Java Standard Edition). – Pripraviť sa na neskorší vývoj rozsiahlych viacvrstvových enterprise aplikácií. – Používať jazyk ArchiMate a rámec TOGAF pri modelovaní viacvrstvových aplikácií. – Zasadenie Java v kontexte JEE a .NET technológií."
+  },
+  {
+    "kod": "VAVJS_B",
+    "nazov": "Vývoj aplikácií v jazyku JavaScript",
+    "garantuje": "Ing. Roman Broniš, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Študent získava body počas semestra za riešenie 3 zadaní: 1. zadanie – maximálne 10% z celkového hodnotenia predmetu, 2. zadanie – maximálne 15% z celkového hodnotenia predmetu a 3. zadanie – maximálne 25% z celkového hodnotenia predmetu. Podmienkou účasti na skúške je získanie minimálne 50% bodového hodnotenia zo zadaní. Písomná skúška tvorí 50% celkového hodnotenia predmetu. Na úspešné ukončenie predmetu je potrebné získať minimálne 50% z maximálneho bodového hodnotenia skúšky a 56% z celkového hodnotenia predmetu. Konečné hodnotenie študenta známkou je dané aktuálnym študijným poriadkom. Študent, ktorý sa dopustí plagiátorstva v projekte v hocijakom rozsahu, bude hodnotený známkou FX.",
+      "zaverecne": "Vypracovanie zadaní – 50% z celkového hodnotenia predmetu. Skúška – 50% z celkového hodnotenia predmetu."
+    },
+    "ciel_predmetu": "Študent získa teoretické a praktické znalosti z jazyka JavaScript a oboznámi sa z jeho využitím aj mimo programovania v prehliadačoch. Získa predstavu o možnostiach využitia jazyka v rôznych programovacích paradigmách od tradičného objektového, funkcionálneho až po asynchrónne a reaktívne programovanie. Spozná využitie najmodernejších črt jazyka a platformy node.js. Získa praktické skúsenosti s tvorbou projektov pre platformu node.js a nástrojov pre vývoj a testovanie."
+  },
+  {
+    "kod": "VPWA_B",
+    "nazov": "Vývoj progresívnych webových aplikácií",
+    "garantuje": "doc. Ing. Peter Trúchly, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "1. priebežné hodnotenie – 44 bodov – príprava a odovzdanie všetkých povinných zadaní a projektov – získanie aspoň 50% z priebežného hodnotenia, tj. min. 22 bodov 2. skúška – 56 bodov Študent, ktorý sa dopustí plagiátorstva v predmete v akomkoľvek rozsahu bude hodnotený známkou FX.",
+      "zaverecne": "1. hodnotenie počas semestra: 44% 2. finálna skúška: 56%"
+    },
+    "ciel_predmetu": "Predmet poskytuje poznatky o vývoji a nasadení progresívnych webových aplikácií, prehľad aktuálnych štandardov, princípov a technológií s tým súvisiacich. Po absolvovaní predmetu študent bude chápať architektúre vývoja progresívnej webovej aplikácie, bude sa orientovať v aktuálnych trendoch a technológiách, bude schopný riešiť vybrané úlohy s využitím webových rámcov, a bude mať poznatky o nasadzovaní v prostredí cloudu. Na to, aby ste si mohli zapísať predmet Vývoj progresívnych webových aplikácií je potrebné mať ukončený predmet Základy webových technológií, alebo už mať základné znalosti vývoja webových aplikácií na strane servera (vrátane jazykov HTML, CSS a JavaScript)."
+  },
+  {
+    "kod": "WAC_I",
+    "nazov": "Vývoj webových aplikácií v prostredí cloudu",
+    "garantuje": "Ing. Milan Unger, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Hodnotenie práce na cvičeniach najviac 30 bodov. Priebežný test počas semestra v písomnej forme za najviac 25 bodov. Záverečná skúška v písomnej forme za najviac 40 bodov. 5 bodov priradených na vyhodnotenie priebežnej práce na semestrálnom projekte.",
+      "zaverecne": "Hodnotenie práce na cvičeniach najviac 30 bodov. Priebežný test počas semestra v písomnej forme za najviac 25 bodov. Záverečná skúška v písomnej forme za najviac 40 bodov. 5 bodov priradených na vyhodnotenie priebežnej práce na semestrálnom projekte."
+    },
+    "ciel_predmetu": "Cieľom predmetu je získať teoretické a praktické znalosti z oblasti vývoja aplikácií v prostredí cloudu s dôrazom na moderné a perspektívne technológie a prístupy. Osvojíť si metodiku základných princípov tvorby testovateľných webových aplikácií formou architektúry mikro služieb a cloud native služieb, a s využitím metodiky full-stack a DevOps vývoja. Získať znalosti potrebné na kontinuálne nasadenie webovej aplikácie do reálnej prevádzky v prostredí cloudu. Pomocou jednoduchých projektov aplikovať získané teoretické vedomosti v praxi. Študent získa vedomosti a zručnosti, ktoré mu pomôžu dekomponovať softvérový systém do sady mikro služieb a nasadiť ich na vhodné prostriedky v prostredí verejných dátových centier. Bude schopný rozlíšiť rôzne typy prostriedkov dostupných vo verejných dátových centrách a kvalifikovane sa rozhodnúť pre využitie vhodného typu. Osvojí si techniku priebežného vývoja a automatizácie softverového vývoja s využitím techník GitOps."
+  },
+  {
+    "kod": "WANT_B",
+    "nazov": "WAN technológie",
+    "garantuje": "prof. Ing. Pavel Čičák, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Semestrálny projekt – minimálne funkčné statické a dynamické smerovanie. Praktický test počas semestra – minimálne 12 bodov. Celkovo z cvičení počas semestra minimálne 25 bodov. Získanie celkovo aspoň 56 bodov.",
+      "zaverecne": "Semestrálny projekt – 25 bodov. Praktický test na cvičeniach – 25 bodov. Záverečná skúška – 50 bodov."
+    },
+    "ciel_predmetu": "Získať informácie a skúsenosti s WAN technológiami, ako MPLS, VPN, externým smerovacím protokolom BGP. Problémy z praxe a väzby medzi smerovacími protokolmi IGP (z predmetu PSIP) a WAN technológiami. Získať praktické skúsenosti z konfigurovania aktívnych sieťových prvkov."
+  },
+  {
+    "kod": "ZDAP_D",
+    "nazov": "Základy didaktiky a pedagogiky",
+    "garantuje": "Mgr. Barbara Drnajová",
+    "semester": null,
+    "hodnotenie": {
+      "priebezne": "Priebežné hodnotenie zoštudovaných a spracovaných materiálov na konzultáciách, záverečný test",
+      "zaverecne": "Hodnotí sa aktivita študenta, príprava a kvalita výučby, záverečný test."
+    },
+    "ciel_predmetu": "Študent nadobudne teoretické základy pedagogiky a didaktiky. Získa poznatky o vyučovacích metódach ako aj o organizačných formách vyučovacieho procesu. Vie využívať taxonómie vzdelávacích cieľov a vhodnú formu pedagogickej komunikácie vo svojom odbore."
+  },
+  {
+    "kod": "ZKGRA_I",
+    "nazov": "Základy kryptografie",
+    "garantuje": "prof. Ing. Volodymyr Khylenko, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "samostatná práca počas semestra — 40% priebežný test — 10% skúška — 50%",
+      "zaverecne": "práca počas semestra — 80% skúška — 50%"
+    },
+    "ciel_predmetu": "Predmet má za úlohu oboznámiť záujemcov so základnými teoretickými a praktickými postupmi v kryptológii. V prvej časti sa študujú klasické šifry a ich možné riešenie. Druhá časť je úvodom do štúdia niektorých algebrických štruktúr, pomocou ktorých je možné pochopiť princípy konštrukcie tzv. blokovej šifry. Ich hlavnými reprezentantmi dnes sú DES, IDEA a RIJNDAEL. Študent bude vedieť formulovať a riešiť problémy v systémoch s verejným kľúčom, ktorých najznámejším reprezentantom je RSA-algoritmus."
+  },
+  {
+    "kod": "ZMABT_B",
+    "nazov": "Základy mobilných a bezdrôtových technológií",
+    "garantuje": "doc. Ing. Marek Galinski, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "Účasť na cvičeniach, vypracovanie zadaní, získanie minimálneho počtu bodov z každej aktivity definovanej v podrobných podmienkach absolvovania predmetu, absolvovanie písomnej skúšky.",
+      "zaverecne": "Zadanie počas semestra s kontrolnými bodmi. Z každého kontrolného bodu nutné získať minimálny počet bodov definovaný v Harmonograme predmetu. Skúška písomná časť s minimálnymi požadovanými bodmi definovanými v harmonograme predmetu. Hodnotenie podľa štandardnej tabuľky."
+    },
+    "ciel_predmetu": "Získať znalosti z oblasti mobilných a bezdrôtových technológií. Pochopiť obmedzenia jednotlivých technológií a brať ich do úvahy pri vývoji riešení fungujúcich v prostredí mobilných a bezdrôtových technológií."
+  },
+  {
+    "kod": "ZNEUS_B",
+    "nazov": "Základy neurónových sietí",
+    "garantuje": "prof. Ing. Vanda Benešová, PhD.",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Priebežné hodnotenie: Hodnotenie na cvičeniach (min. 5/ max. 30 bodov) Priebežný test (min. 3/ max. 15 bodov) Skúška: Písomná skúška (min. 5/ max. 55 bodov)",
+      "zaverecne": "Hodnotenie počas semestra 10 priebežných zadaní na cvičeniach: 30% Priebežný test počas semestra: 15% Skúška Písomná skúška: 55%"
+    },
+    "ciel_predmetu": "Po absolvovaní predmetu bude študent/ka rozumieť základným princípom umelých neurónových sietí, poznat' základné modely neurónových sietí a vedieť ich vhodne použiť pri riešení rôznych úloh (napr. rozpoznávanie obrazcov, klasifikácia, predikcia časových radov, zapamätávanie vzorov a iných). Prednášky sú kombinované s vypracovaním samostatných zadaní na cvičeniach."
+  },
+  {
+    "kod": "ZRI_B",
+    "nazov": "Základy reverzného inžinierstva",
+    "garantuje": "Ing. Robert Lipovský",
+    "semester": "ZS",
+    "hodnotenie": {
+      "priebezne": "Študent musí v rámci cvičení odovzdať všetky zadané úlohy a úlohy musia byť cvičiacim prevzaté. Na konci semestra musí študent absolvovať skúšku. Za vyriešené úlohy môže študent získať 80 bodov a za skúšku 20 bodov.",
+      "zaverecne": "priebežné hodnotenie: zadania na cvičeniach – 80 bodov záverečná skúška – 20 bodov"
+    },
+    "ciel_predmetu": "Absolvovaním predmetu študent získa základné znalosti o technikách reverzného inžinierstva a ich aplikácii v praxi pri analýze funkcionality softvéru, pri analýze škodlivého kódu a pri ladení programu hľadaním a odstraňovaním chýb v programe. Tieto techniky sa skúmajú v prostredí jazyka assembler na platforme x86 a prípadne v prostredí jazyku C. Okrem toho sa študent oboznámi s princípmi vyšších programovacích jazykov (Java, .NET) a technikami reverzného inžinierstva na platformách Linux a Android."
+  },
+  {
+    "kod": "WTECH_B",
+    "nazov": "Základy webových technológií",
+    "garantuje": "doc. Ing. Peter Trúchly, PhD.",
+    "semester": "LS",
+    "hodnotenie": {
+      "priebezne": "1. priebežné hodnotenie počas výučby – spolu za 56 bodov – príprava a odovzdanie všetkých povinných zadaní a projektov – získanie aspoň 50% priebežného hodnotenia, tj. min. 28 bodov z: – krátke testy – 6 bodov – praktický test – 10 bodov (minimum 3 body) – projekt – 40 bodov 2. skúška – 44 bodov Študent, ktorý sa dopustí plagiátorstva v predmete v akomkoľvek rozsahu bude hodnotený známkou FX.",
+      "zaverecne": "1. hodnotenie počas výučby: 56% 2. finálna skúška: 44%"
+    },
+    "ciel_predmetu": "Predmet poskytuje základné poznatky o architektúre webových aplikácií/dynamických webových stránok, prehľad aktuálnych štandardov, princípov a technológií. Po absolvovaní predmetu študent bude chápať základnú architektúru webovej aplikácie, bude sa orientovať v aktuálnych trendoch a technológiách spojených s tvorbou webových aplikácií, a bude schopný riešiť vybrané úlohy s využitím webových rámcov (angl. web frameworks). Nadväzujúcim kurzom je predmet Vývoj progresívnych webových aplikácií."
+  }
+]
